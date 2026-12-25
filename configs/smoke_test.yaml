@@ -1,0 +1,14 @@
+# 冒煙測試：很小的模型 + 1 epoch，用來確認環境與流程能跑（CPU 幾分鐘內）
+member: smoke
+description: tiny model pipeline check
+train_tracks: [1]
+eval_tracks: [1]
+model:
+  name: hf_cross_encoder
+  params:
+    pretrained: hf-internal-testing/tiny-random-BertForSequenceClassification
+    epochs: 1
+    batch_size: 64
+    consistency_weight: 0.5
+inference:
+  symmetric: true

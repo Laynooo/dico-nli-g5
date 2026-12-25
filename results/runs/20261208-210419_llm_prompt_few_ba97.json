@@ -1,0 +1,217 @@
+{
+  "run_id": "20261208-210419_llm_prompt_few_ba97",
+  "member": "王緯宸",
+  "config": "llm_prompt_few",
+  "model": "llm_prompt",
+  "description": "Qwen2.5-0.5B-Instruct 1 fixed train examples per label; English prompt; ABCD restricted logits",
+  "note": "Exploratory seed42 few-shot: one fixed train example per class; symmetric off",
+  "git_commit": "80cc191",
+  "train_seconds": 0.0,
+  "config_full": {
+    "member": "王緯宸",
+    "description": "Qwen2.5-0.5B-Instruct 1 fixed train examples per label; English prompt; ABCD restricted logits",
+    "seed": 42,
+    "train_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "model": {
+      "name": "llm_prompt",
+      "params": {
+        "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+        "few_shot_k": 1,
+        "prompt_lang": "en",
+        "seed": 42,
+        "batch_size": 16,
+        "max_len": 2048
+      }
+    },
+    "inference": {
+      "symmetric": false
+    },
+    "save_model": true
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.2413,
+      "soft_cons": 0.5199,
+      "hard_cons": 0.2166,
+      "macro_f1": 0.219,
+      "accuracy": 0.3015,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            133,
+            24,
+            17,
+            0
+          ],
+          [
+            145,
+            37,
+            8,
+            0
+          ],
+          [
+            89,
+            72,
+            29,
+            0
+          ],
+          [
+            54,
+            35,
+            17,
+            0
+          ]
+        ]
+      }
+    },
+    "track2": {
+      "weighted_f1": 0.2508,
+      "soft_cons": 0.5993,
+      "hard_cons": 0.2527,
+      "macro_f1": 0.2272,
+      "accuracy": 0.3227,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            149,
+            6,
+            19,
+            0
+          ],
+          [
+            156,
+            22,
+            12,
+            0
+          ],
+          [
+            108,
+            40,
+            42,
+            0
+          ],
+          [
+            80,
+            2,
+            24,
+            0
+          ]
+        ]
+      }
+    },
+    "track3": {
+      "weighted_f1": 0.2447,
+      "soft_cons": 0.4188,
+      "hard_cons": 0.1516,
+      "macro_f1": 0.2228,
+      "accuracy": 0.2818,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            104,
+            33,
+            37,
+            0
+          ],
+          [
+            140,
+            31,
+            19,
+            0
+          ],
+          [
+            71,
+            69,
+            50,
+            0
+          ],
+          [
+            45,
+            31,
+            29,
+            1
+          ]
+        ]
+      }
+    },
+    "track4": {
+      "weighted_f1": 0.2567,
+      "soft_cons": 0.5361,
+      "hard_cons": 0.2082,
+      "macro_f1": 0.2319,
+      "accuracy": 0.3093,
+      "n_instances": 3960,
+      "n_reversible_pairs": 1662,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            760,
+            134,
+            150,
+            0
+          ],
+          [
+            794,
+            221,
+            125,
+            0
+          ],
+          [
+            590,
+            306,
+            244,
+            0
+          ],
+          [
+            360,
+            129,
+            147,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

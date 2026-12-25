@@ -1,0 +1,16 @@
+member: 王緯宸
+description: features_gbdt independently trained on track 3; symmetric off
+seed: 42
+train_tracks: [3]
+eval_tracks: [3]
+model:
+  name: features_gbdt
+  params: 
+    n_estimators: 100
+    learning_rate: 0.1
+    max_depth: 3
+    min_samples_leaf: 5
+    random_state: 42
+inference:
+  symmetric: false
+save_model: true

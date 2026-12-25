@@ -1,0 +1,18 @@
+# 一致性方法：mDeBERTa + 方向一致性 loss + 對稱推論（林綖宣）
+member: 林綖宣
+description: mDeBERTa + consistency loss + symmetric inference
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+model:
+  name: hf_cross_encoder
+  params:
+    pretrained: microsoft/mdeberta-v3-base
+    max_len: 64
+    lr: 2.0e-5
+    epochs: 5
+    batch_size: 32
+    consistency_weight: 1.0
+inference:
+  symmetric: true   # 灰色地帶，正式提交前需揭露/詢問主辦方
+save_model: false

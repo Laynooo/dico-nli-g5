@@ -1,0 +1,11 @@
+member: 王緯宸
+description: majority independently trained on track 4; symmetric off
+seed: 42
+train_tracks: [4]
+eval_tracks: [4]
+model:
+  name: majority
+  params: {}
+inference:
+  symmetric: false
+save_model: true

@@ -1,0 +1,78 @@
+{
+  "run_id": "20261208-101534_baseline_tfidf_lr_bd1c",
+  "member": "蔡翔宇",
+  "config": "baseline_tfidf_lr",
+  "model": "tfidf_lr",
+  "description": "char TF-IDF + LR baseline",
+  "note": "per-track T4 sym=true",
+  "git_commit": "5ed8555",
+  "train_seconds": 20.4,
+  "config_full": {
+    "member": "蔡翔宇",
+    "description": "char TF-IDF + LR baseline",
+    "seed": 42,
+    "train_tracks": [
+      4
+    ],
+    "eval_tracks": [
+      4
+    ],
+    "model": {
+      "name": "tfidf_lr",
+      "params": {
+        "ngram_min": 2,
+        "ngram_max": 4,
+        "C": 4.0
+      }
+    },
+    "inference": {
+      "symmetric": true
+    },
+    "save_model": false
+  },
+  "dev": {
+    "track4": {
+      "weighted_f1": 0.535,
+      "soft_cons": 0.914,
+      "hard_cons": 0.6101,
+      "macro_f1": 0.5021,
+      "accuracy": 0.5462,
+      "n_instances": 3960,
+      "n_reversible_pairs": 1662,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            458,
+            234,
+            234,
+            118
+          ],
+          [
+            197,
+            785,
+            74,
+            84
+          ],
+          [
+            197,
+            74,
+            785,
+            84
+          ],
+          [
+            180,
+            160,
+            161,
+            135
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+﻿member: 許逸銘
+description: XLM-R large cross-encoder
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+model:
+  name: hf_cross_encoder
+  params:
+    pretrained: xlm-roberta-large
+    max_len: 64
+    lr: 1.0e-5
+    epochs: 5
+    batch_size: 16
+    grad_accum: 2
+    warmup_ratio: 0.1
+    fp16: true
+save_model: true

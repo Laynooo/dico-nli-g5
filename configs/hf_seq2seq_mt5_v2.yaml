@@ -1,0 +1,21 @@
+member: 王緯宸
+description: mT5-base T1 diagnostic; five epochs; lower learning rate; no early stopping
+seed: 42
+train_tracks: [1]
+eval_tracks: [1]
+model:
+  name: hf_seq2seq
+  params:
+    model_name: google/mt5-base
+    revision: 2eb15465c5dd7f72a8f7984306ad05ebc3dd1e1f
+    lr: 0.0003
+    epochs: 5
+    batch_size: 32
+    seed: 42
+    optimizer: adafactor
+    mixed_precision: true
+    gradient_checkpointing: true
+    early_stopping_patience: null
+inference:
+  symmetric: false
+save_model: true

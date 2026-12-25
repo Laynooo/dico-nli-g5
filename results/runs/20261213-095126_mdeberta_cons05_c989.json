@@ -1,0 +1,221 @@
+{
+  "run_id": "20261213-095126_mdeberta_cons05_c989",
+  "member": "林綖宣",
+  "config": "mdeberta_cons05",
+  "model": "hf_cross_encoder",
+  "description": "mDeBERTa consistency weight 0.5",
+  "note": "lin: cons05 on RTX4060 eval_bs1",
+  "git_commit": "476a4bb",
+  "train_seconds": 11002.2,
+  "config_full": {
+    "member": "林綖宣",
+    "description": "mDeBERTa consistency weight 0.5",
+    "seed": 42,
+    "train_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "model": {
+      "name": "hf_cross_encoder",
+      "params": {
+        "pretrained": "microsoft/mdeberta-v3-base",
+        "max_len": 64,
+        "lr": 2e-05,
+        "epochs": 5,
+        "batch_size": 32,
+        "warmup_ratio": 0.1,
+        "consistency_weight": 0.5,
+        "flip_augment": false,
+        "add_lang_tags": false,
+        "fp16": true,
+        "eval_batch_size": 1
+      }
+    },
+    "inference": {
+      "symmetric": true
+    },
+    "save_model": false
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.8161,
+      "soft_cons": 0.8736,
+      "hard_cons": 0.8339,
+      "macro_f1": 0.79,
+      "accuracy": 0.8091,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            132,
+            5,
+            5,
+            32
+          ],
+          [
+            5,
+            165,
+            1,
+            19
+          ],
+          [
+            5,
+            1,
+            165,
+            19
+          ],
+          [
+            9,
+            11,
+            14,
+            72
+          ]
+        ]
+      }
+    },
+    "track2": {
+      "weighted_f1": 0.78,
+      "soft_cons": 0.8736,
+      "hard_cons": 0.7942,
+      "macro_f1": 0.7563,
+      "accuracy": 0.7742,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            120,
+            9,
+            9,
+            36
+          ],
+          [
+            12,
+            160,
+            1,
+            17
+          ],
+          [
+            12,
+            1,
+            160,
+            17
+          ],
+          [
+            11,
+            8,
+            16,
+            71
+          ]
+        ]
+      }
+    },
+    "track3": {
+      "weighted_f1": 0.758,
+      "soft_cons": 0.87,
+      "hard_cons": 0.7762,
+      "macro_f1": 0.7335,
+      "accuracy": 0.753,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            114,
+            10,
+            10,
+            40
+          ],
+          [
+            14,
+            158,
+            2,
+            16
+          ],
+          [
+            14,
+            2,
+            158,
+            16
+          ],
+          [
+            9,
+            15,
+            15,
+            67
+          ]
+        ]
+      }
+    },
+    "track4": {
+      "weighted_f1": 0.7335,
+      "soft_cons": 0.8478,
+      "hard_cons": 0.7455,
+      "macro_f1": 0.7082,
+      "accuracy": 0.7255,
+      "n_instances": 3960,
+      "n_reversible_pairs": 1662,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            670,
+            65,
+            65,
+            244
+          ],
+          [
+            94,
+            904,
+            11,
+            131
+          ],
+          [
+            94,
+            11,
+            904,
+            131
+          ],
+          [
+            54,
+            74,
+            113,
+            395
+          ]
+        ]
+      }
+    }
+  }
+}

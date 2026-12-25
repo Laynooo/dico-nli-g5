@@ -1,0 +1,15 @@
+# Baseline：TF-IDF + LR，每個 track 各自訓練請改 train_tracks / eval_tracks
+member: 蔡翔宇
+description: char TF-IDF + LR baseline
+seed: 42
+train_tracks: [1]
+eval_tracks: [1]
+model:
+  name: tfidf_lr
+  params:
+    ngram_min: 2
+    ngram_max: 4
+    C: 4.0
+inference:
+  symmetric: false
+save_model: false

@@ -1,0 +1,23 @@
+# 每一筆自己的文字先翻成英文，再用英文 NLI 模型微調。先跑 scripts/translation_check.py 看翻譯品質
+# 需揭露：NLLB-200（CC-BY-NC）、DeBERTa-v3-base-mnli-fever-anli（用 MNLI / FEVER / ANLI 訓練，MIT）
+member: 戴治心
+description: 翻成英文（NLLB-200 distilled 1.3B）+ DeBERTa-v3-base NLI 預訓練（MNLI/FEVER/ANLI）
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+model:
+  name: hf_translate_en
+  params:
+    pretrained: MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli
+    translator: facebook/nllb-200-distilled-1.3B
+    translate_batch_size: 64
+    num_beams: 4
+    max_len: 64
+    lr: 2.0e-5
+    epochs: 3
+    batch_size: 32
+    warmup_ratio: 0.1
+    fp16: true
+inference:
+  symmetric: false
+save_model: true

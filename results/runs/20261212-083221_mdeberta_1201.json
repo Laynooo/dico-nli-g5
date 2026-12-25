@@ -1,0 +1,219 @@
+{
+  "run_id": "20261212-083221_mdeberta_1201",
+  "member": "林綖宣",
+  "config": "mdeberta",
+  "model": "hf_cross_encoder",
+  "description": "mDeBERTa-v3-base cross-encoder",
+  "note": "lin: sym off",
+  "git_commit": "77af346",
+  "train_seconds": 962.5,
+  "config_full": {
+    "member": "林綖宣",
+    "description": "mDeBERTa-v3-base cross-encoder",
+    "seed": 42,
+    "train_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "model": {
+      "name": "hf_cross_encoder",
+      "params": {
+        "pretrained": "microsoft/mdeberta-v3-base",
+        "max_len": 64,
+        "lr": 2e-05,
+        "epochs": 5,
+        "batch_size": 32,
+        "warmup_ratio": 0.1,
+        "consistency_weight": 0.0,
+        "add_lang_tags": false,
+        "fp16": true
+      }
+    },
+    "inference": {
+      "symmetric": false
+    },
+    "save_model": false
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.8106,
+      "soft_cons": 0.8664,
+      "hard_cons": 0.8231,
+      "macro_f1": 0.7839,
+      "accuracy": 0.8061,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            140,
+            4,
+            4,
+            26
+          ],
+          [
+            9,
+            164,
+            1,
+            16
+          ],
+          [
+            8,
+            2,
+            162,
+            18
+          ],
+          [
+            14,
+            12,
+            14,
+            66
+          ]
+        ]
+      }
+    },
+    "track2": {
+      "weighted_f1": 0.7449,
+      "soft_cons": 0.8412,
+      "hard_cons": 0.7509,
+      "macro_f1": 0.7207,
+      "accuracy": 0.7409,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            133,
+            12,
+            7,
+            22
+          ],
+          [
+            19,
+            150,
+            1,
+            20
+          ],
+          [
+            21,
+            3,
+            146,
+            20
+          ],
+          [
+            13,
+            14,
+            19,
+            60
+          ]
+        ]
+      }
+    },
+    "track3": {
+      "weighted_f1": 0.754,
+      "soft_cons": 0.8592,
+      "hard_cons": 0.7653,
+      "macro_f1": 0.7294,
+      "accuracy": 0.75,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            130,
+            8,
+            9,
+            27
+          ],
+          [
+            17,
+            153,
+            3,
+            17
+          ],
+          [
+            19,
+            3,
+            151,
+            17
+          ],
+          [
+            15,
+            17,
+            13,
+            61
+          ]
+        ]
+      }
+    },
+    "track4": {
+      "weighted_f1": 0.7391,
+      "soft_cons": 0.8303,
+      "hard_cons": 0.7395,
+      "macro_f1": 0.7131,
+      "accuracy": 0.7331,
+      "n_instances": 3960,
+      "n_reversible_pairs": 1662,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            782,
+            49,
+            50,
+            163
+          ],
+          [
+            120,
+            885,
+            9,
+            126
+          ],
+          [
+            120,
+            16,
+            879,
+            125
+          ],
+          [
+            96,
+            79,
+            104,
+            357
+          ]
+        ]
+      }
+    }
+  }
+}

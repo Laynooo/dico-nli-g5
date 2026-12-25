@@ -1,0 +1,221 @@
+{
+  "run_id": "20261215-135412_mdeberta_cons01_03ad",
+  "member": "林綖宣",
+  "config": "mdeberta_cons01",
+  "model": "hf_cross_encoder",
+  "description": "mDeBERTa consistency weight 0.1",
+  "note": "lin: cons01 lr3e-5 sym on seed43 eval_bs1",
+  "git_commit": "d543dbf",
+  "train_seconds": 3972.9,
+  "config_full": {
+    "member": "林綖宣",
+    "description": "mDeBERTa consistency weight 0.1",
+    "seed": 43,
+    "train_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "model": {
+      "name": "hf_cross_encoder",
+      "params": {
+        "pretrained": "microsoft/mdeberta-v3-base",
+        "max_len": 64,
+        "lr": 3e-05,
+        "epochs": 5,
+        "batch_size": 32,
+        "warmup_ratio": 0.1,
+        "consistency_weight": 0.1,
+        "flip_augment": false,
+        "add_lang_tags": false,
+        "fp16": true,
+        "eval_batch_size": 1
+      }
+    },
+    "inference": {
+      "symmetric": true
+    },
+    "save_model": true
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.815,
+      "soft_cons": 0.8845,
+      "hard_cons": 0.8375,
+      "macro_f1": 0.7896,
+      "accuracy": 0.8091,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            140,
+            4,
+            4,
+            26
+          ],
+          [
+            7,
+            162,
+            2,
+            19
+          ],
+          [
+            7,
+            2,
+            162,
+            19
+          ],
+          [
+            13,
+            9,
+            14,
+            70
+          ]
+        ]
+      }
+    },
+    "track2": {
+      "weighted_f1": 0.7797,
+      "soft_cons": 0.87,
+      "hard_cons": 0.7978,
+      "macro_f1": 0.7545,
+      "accuracy": 0.7727,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            130,
+            7,
+            7,
+            30
+          ],
+          [
+            11,
+            156,
+            2,
+            21
+          ],
+          [
+            11,
+            2,
+            156,
+            21
+          ],
+          [
+            11,
+            10,
+            17,
+            68
+          ]
+        ]
+      }
+    },
+    "track3": {
+      "weighted_f1": 0.7553,
+      "soft_cons": 0.8773,
+      "hard_cons": 0.7834,
+      "macro_f1": 0.7286,
+      "accuracy": 0.75,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            126,
+            9,
+            9,
+            30
+          ],
+          [
+            15,
+            154,
+            2,
+            19
+          ],
+          [
+            15,
+            2,
+            154,
+            19
+          ],
+          [
+            15,
+            12,
+            18,
+            61
+          ]
+        ]
+      }
+    },
+    "track4": {
+      "weighted_f1": 0.7399,
+      "soft_cons": 0.8628,
+      "hard_cons": 0.7641,
+      "macro_f1": 0.7128,
+      "accuracy": 0.7326,
+      "n_instances": 3960,
+      "n_reversible_pairs": 1662,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            764,
+            48,
+            48,
+            184
+          ],
+          [
+            101,
+            888,
+            15,
+            136
+          ],
+          [
+            101,
+            15,
+            888,
+            136
+          ],
+          [
+            88,
+            74,
+            113,
+            361
+          ]
+        ]
+      }
+    }
+  }
+}

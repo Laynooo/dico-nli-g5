@@ -1,0 +1,84 @@
+{
+  "run_id": "20261208-202552_mdeberta_t1_0e62",
+  "member": "許逸銘",
+  "config": "mdeberta_t1",
+  "model": "hf_cross_encoder",
+  "description": "mDeBERTa-v3-base cross-encoder (Track 1 only)",
+  "note": "baseline T1 only",
+  "git_commit": "5893374",
+  "train_seconds": 1489.0,
+  "config_full": {
+    "member": "許逸銘",
+    "description": "mDeBERTa-v3-base cross-encoder (Track 1 only)",
+    "seed": 42,
+    "train_tracks": [
+      1
+    ],
+    "eval_tracks": [
+      1
+    ],
+    "model": {
+      "name": "hf_cross_encoder",
+      "params": {
+        "pretrained": "microsoft/mdeberta-v3-base",
+        "max_len": 64,
+        "lr": 2e-05,
+        "epochs": 5,
+        "batch_size": 32,
+        "warmup_ratio": 0.1,
+        "consistency_weight": 0.0,
+        "add_lang_tags": false,
+        "fp16": true
+      }
+    },
+    "inference": {
+      "symmetric": false
+    },
+    "save_model": false
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.8094,
+      "soft_cons": 0.8592,
+      "hard_cons": 0.8159,
+      "macro_f1": 0.7857,
+      "accuracy": 0.8076,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            138,
+            5,
+            6,
+            25
+          ],
+          [
+            10,
+            165,
+            2,
+            13
+          ],
+          [
+            12,
+            3,
+            164,
+            11
+          ],
+          [
+            13,
+            12,
+            15,
+            66
+          ]
+        ]
+      }
+    }
+  }
+}

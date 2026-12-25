@@ -1,0 +1,25 @@
+# Directional Consistency Experiment - Lambda 0.5
+member: 林綖宣
+description: mDeBERTa consistency weight 0.5
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+
+model:
+  name: hf_cross_encoder
+  params:
+    pretrained: microsoft/mdeberta-v3-base
+    max_len: 64
+    lr: 2.0e-5
+    epochs: 5
+    batch_size: 32
+    warmup_ratio: 0.1
+    consistency_weight: 0.5
+    flip_augment: false
+    add_lang_tags: false
+    fp16: true
+
+inference:
+  symmetric: false
+
+save_model: false

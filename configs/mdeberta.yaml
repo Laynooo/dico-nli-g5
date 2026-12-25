@@ -1,0 +1,21 @@
+# 主力模型：mDeBERTa cross-encoder，用 track 1-4 全部訓練、四個 track 都評分
+member: 許逸銘
+description: mDeBERTa-v3-base cross-encoder
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+model:
+  name: hf_cross_encoder
+  params:
+    pretrained: microsoft/mdeberta-v3-base
+    max_len: 64
+    lr: 3.0e-5
+    epochs: 5
+    batch_size: 32
+    warmup_ratio: 0.1
+    consistency_weight: 0.0
+    add_lang_tags: false
+    fp16: true
+inference:
+  symmetric: false
+save_model: false

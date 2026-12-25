@@ -1,0 +1,32 @@
+member: 王緯宸
+description: mT5-base generative ABCD; full train tracks1-4; 3 epochs; Adafactor;
+  bf16 training; best dev epoch
+seed: 42
+train_tracks:
+- 1
+- 2
+- 3
+- 4
+eval_tracks:
+- 1
+- 2
+- 3
+- 4
+model:
+  name: hf_seq2seq
+  params:
+    model_name: google/mt5-base
+    lr: 0.001
+    epochs: 3
+    batch_size: 32
+    seed: 42
+    revision: 2eb15465c5dd7f72a8f7984306ad05ebc3dd1e1f
+    optimizer: adafactor
+    mixed_precision: true
+    gradient_checkpointing: true
+    resume_dir: outputs/wang_mt5_resume
+    checkpoint_every_batches: 100
+    early_stopping_patience: 1
+inference:
+  symmetric: false
+save_model: true

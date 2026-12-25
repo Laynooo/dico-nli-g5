@@ -1,0 +1,74 @@
+{
+  "run_id": "20261208-205650_majority_t3_3eb7",
+  "member": "王緯宸",
+  "config": "majority_t3",
+  "model": "majority",
+  "description": "majority independently trained on track 3; symmetric off",
+  "note": "Independent track; CP1 feature reconstruction; symmetric off; author identity corrected before this reproducible rerun",
+  "git_commit": "ecb3f81",
+  "train_seconds": 0.0,
+  "config_full": {
+    "member": "王緯宸",
+    "description": "majority independently trained on track 3; symmetric off",
+    "seed": 42,
+    "train_tracks": [
+      3
+    ],
+    "eval_tracks": [
+      3
+    ],
+    "model": {
+      "name": "majority",
+      "params": {}
+    },
+    "inference": {
+      "symmetric": false
+    },
+    "save_model": true
+  },
+  "dev": {
+    "track3": {
+      "weighted_f1": 0.1287,
+      "soft_cons": 0.0,
+      "hard_cons": 0.0,
+      "macro_f1": 0.1118,
+      "accuracy": 0.2879,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            0,
+            174,
+            0,
+            0
+          ],
+          [
+            0,
+            190,
+            0,
+            0
+          ],
+          [
+            0,
+            190,
+            0,
+            0
+          ],
+          [
+            0,
+            106,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,341 @@
+[
+  {
+    "run_id": "20261208-220441_hf_seq2seq_mt5_ed27",
+    "seed": 42,
+    "params": {
+      "model_name": "google/mt5-base",
+      "lr": 0.001,
+      "epochs": 3,
+      "batch_size": 32,
+      "seed": 42,
+      "revision": "2eb15465c5dd7f72a8f7984306ad05ebc3dd1e1f",
+      "optimizer": "adafactor",
+      "mixed_precision": true,
+      "gradient_checkpointing": true,
+      "resume_dir": "outputs/wang_mt5_resume",
+      "checkpoint_every_batches": 100
+    },
+    "answer_token_ids": {
+      "A": [
+        298
+      ],
+      "B": [
+        364
+      ],
+      "C": [
+        371
+      ],
+      "D": [
+        431
+      ]
+    },
+    "training": {
+      "best_epoch": 1,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.8852725849976123,
+          "selection_dev_weighted_f1": 0.128698752228164
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.696994999983546,
+          "selection_dev_weighted_f1": 0.128698752228164
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6913424361500158,
+          "selection_dev_weighted_f1": 0.11000654022236755
+        }
+      ]
+    },
+    "dev": {
+      "track1": {
+        "prediction_counts": {
+          "BACKWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track2": {
+        "prediction_counts": {
+          "BACKWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track3": {
+        "prediction_counts": {
+          "BACKWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track4": {
+        "prediction_counts": {
+          "BACKWARD_ENTAILMENT": 3960
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      }
+    }
+  },
+  {
+    "run_id": "20261208-224904_hf_seq2seq_mt5_c02d",
+    "seed": 43,
+    "params": {
+      "model_name": "google/mt5-base",
+      "lr": 0.001,
+      "epochs": 3,
+      "batch_size": 32,
+      "seed": 43,
+      "revision": "2eb15465c5dd7f72a8f7984306ad05ebc3dd1e1f",
+      "optimizer": "adafactor",
+      "mixed_precision": true,
+      "gradient_checkpointing": true,
+      "resume_dir": "outputs/wang_mt5_resume",
+      "checkpoint_every_batches": 100,
+      "early_stopping_patience": 1
+    },
+    "answer_token_ids": {
+      "A": [
+        298
+      ],
+      "B": [
+        364
+      ],
+      "C": [
+        371
+      ],
+      "D": [
+        431
+      ]
+    },
+    "training": {
+      "best_epoch": 1,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.8723539439866747,
+          "selection_dev_weighted_f1": 0.128698752228164
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6982534752455349,
+          "selection_dev_weighted_f1": 0.11000654022236755
+        }
+      ]
+    },
+    "dev": {
+      "track1": {
+        "prediction_counts": {
+          "FORWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track2": {
+        "prediction_counts": {
+          "FORWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track3": {
+        "prediction_counts": {
+          "FORWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track4": {
+        "prediction_counts": {
+          "FORWARD_ENTAILMENT": 3960
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      }
+    }
+  },
+  {
+    "run_id": "20261208-224938_hf_seq2seq_mt5_8e8e",
+    "seed": 44,
+    "params": {
+      "model_name": "google/mt5-base",
+      "lr": 0.001,
+      "epochs": 3,
+      "batch_size": 32,
+      "seed": 44,
+      "revision": "2eb15465c5dd7f72a8f7984306ad05ebc3dd1e1f",
+      "optimizer": "adafactor",
+      "mixed_precision": true,
+      "gradient_checkpointing": true,
+      "resume_dir": "outputs/wang_mt5_resume",
+      "checkpoint_every_batches": 100,
+      "early_stopping_patience": 1
+    },
+    "answer_token_ids": {
+      "A": [
+        298
+      ],
+      "B": [
+        364
+      ],
+      "C": [
+        371
+      ],
+      "D": [
+        431
+      ]
+    },
+    "training": {
+      "best_epoch": 2,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.0219856687594961,
+          "selection_dev_weighted_f1": 0.11000654022236755
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6949066181981944,
+          "selection_dev_weighted_f1": 0.128698752228164
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6890028443649292,
+          "selection_dev_weighted_f1": 0.128698752228164
+        }
+      ]
+    },
+    "dev": {
+      "track1": {
+        "prediction_counts": {
+          "BACKWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track2": {
+        "prediction_counts": {
+          "BACKWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track3": {
+        "prediction_counts": {
+          "BACKWARD_ENTAILMENT": 660
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      },
+      "track4": {
+        "prediction_counts": {
+          "BACKWARD_ENTAILMENT": 3960
+        },
+        "constant_prediction": true,
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0
+      }
+    }
+  },
+  {
+    "run_id": "20261212-212720_hf_seq2seq_mt5_v2_52cf",
+    "seed": 42,
+    "params": {
+      "model_name": "google/mt5-base",
+      "revision": "2eb15465c5dd7f72a8f7984306ad05ebc3dd1e1f",
+      "lr": 0.0003,
+      "epochs": 5,
+      "batch_size": 32,
+      "seed": 42,
+      "optimizer": "adafactor",
+      "mixed_precision": true,
+      "gradient_checkpointing": true,
+      "early_stopping_patience": null,
+      "resume_dir": "outputs/wang_mt5_v2_resume"
+    },
+    "answer_token_ids": {
+      "A": [
+        298
+      ],
+      "B": [
+        364
+      ],
+      "C": [
+        371
+      ],
+      "D": [
+        431
+      ]
+    },
+    "training": {
+      "best_epoch": 5,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 3.883847789729919,
+          "selection_dev_weighted_f1": 0.11000654022236755
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.8789758381288668,
+          "selection_dev_weighted_f1": 0.11000654022236755
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.7674384979258079,
+          "selection_dev_weighted_f1": 0.24659182981983174
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.722755396389632,
+          "selection_dev_weighted_f1": 0.29578140530621605
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.5805279730496479,
+          "selection_dev_weighted_f1": 0.5442391288491706
+        }
+      ]
+    },
+    "dev": {
+      "track1": {
+        "prediction_counts": {
+          "FORWARD_ENTAILMENT": 381,
+          "EQUIVALENCE": 137,
+          "BACKWARD_ENTAILMENT": 116,
+          "NEGATIVE_OTHER": 26
+        },
+        "constant_prediction": false,
+        "weighted_f1": 0.5442,
+        "soft_cons": 0.5776,
+        "hard_cons": 0.5162
+      }
+    }
+  }
+]

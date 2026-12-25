@@ -1,0 +1,80 @@
+{
+  "run_id": "20261208-205712_gbdt_surface_e6a6",
+  "member": "王緯宸",
+  "config": "gbdt_surface",
+  "model": "features_gbdt",
+  "description": "features_gbdt independently trained on track 1; symmetric off",
+  "note": "Independent track; CP1 feature reconstruction; symmetric off; author identity corrected before this reproducible rerun",
+  "git_commit": "ecb3f81",
+  "train_seconds": 1.0,
+  "config_full": {
+    "member": "王緯宸",
+    "description": "features_gbdt independently trained on track 1; symmetric off",
+    "seed": 42,
+    "train_tracks": [
+      1
+    ],
+    "eval_tracks": [
+      1
+    ],
+    "model": {
+      "name": "features_gbdt",
+      "params": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "min_samples_leaf": 5,
+        "random_state": 42
+      }
+    },
+    "inference": {
+      "symmetric": false
+    },
+    "save_model": true
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.5956,
+      "soft_cons": 0.8375,
+      "hard_cons": 0.6101,
+      "macro_f1": 0.5707,
+      "accuracy": 0.5985,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            88,
+            30,
+            31,
+            25
+          ],
+          [
+            34,
+            135,
+            11,
+            10
+          ],
+          [
+            34,
+            10,
+            135,
+            11
+          ],
+          [
+            33,
+            13,
+            23,
+            37
+          ]
+        ]
+      }
+    }
+  }
+}

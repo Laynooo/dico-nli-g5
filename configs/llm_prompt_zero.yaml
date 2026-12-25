@@ -1,0 +1,18 @@
+member: 王緯宸
+description: Qwen2.5-0.5B-Instruct 0 fixed train examples per label; English prompt; ABCD restricted logits
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+model:
+  name: llm_prompt
+  params:
+    model_name: Qwen/Qwen2.5-0.5B-Instruct
+    revision: 7ae557604adf67be50417f59c2c2f167def9a775
+    few_shot_k: 0
+    prompt_lang: en
+    seed: 42
+    batch_size: 16
+    max_len: 2048
+inference:
+  symmetric: false
+save_model: true

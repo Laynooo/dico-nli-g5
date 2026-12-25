@@ -1,0 +1,28 @@
+# 資料（用 scripts/download_data.py 下載，不要上傳）
+data/*
+!data/.gitkeep
+
+# 模型權重、預測檔、提交 zip（太大，放雲端硬碟）
+outputs/*
+!outputs/.gitkeep
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.zip
+
+# 實驗紀錄 JSON 要上傳 → results/runs/*.json 不忽略
+
+# Python / 環境
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+wandb/
+mlruns/
+.DS_Store
+.idea/
+.vscode/
+

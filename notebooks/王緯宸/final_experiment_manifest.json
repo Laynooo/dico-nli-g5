@@ -1,0 +1,3157 @@
+[
+  {
+    "run_id": "20261208-205628_majority_abb4",
+    "config": "majority",
+    "seed": 42,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205805_majority_7a33",
+    "config": "majority",
+    "seed": 43,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205937_majority_6556",
+    "config": "majority",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205639_majority_t2_5094",
+    "config": "majority_t2",
+    "seed": 42,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track2": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205818_majority_t2_706c",
+    "config": "majority_t2",
+    "seed": 43,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track2": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205948_majority_t2_8bd2",
+    "config": "majority_t2",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track2": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205650_majority_t3_3eb7",
+    "config": "majority_t3",
+    "seed": 42,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track3": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205825_majority_t3_85b6",
+    "config": "majority_t3",
+    "seed": 43,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track3": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205959_majority_t3_10c2",
+    "config": "majority_t3",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track3": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205701_majority_t4_381a",
+    "config": "majority_t4",
+    "seed": 42,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track4": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              1044,
+              0,
+              0
+            ],
+            [
+              0,
+              1140,
+              0,
+              0
+            ],
+            [
+              0,
+              1140,
+              0,
+              0
+            ],
+            [
+              0,
+              636,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205833_majority_t4_b016",
+    "config": "majority_t4",
+    "seed": 43,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track4": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              1044,
+              0,
+              0
+            ],
+            [
+              0,
+              1140,
+              0,
+              0
+            ],
+            [
+              0,
+              1140,
+              0,
+              0
+            ],
+            [
+              0,
+              636,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-210010_majority_t4_7280",
+    "config": "majority_t4",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track4": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              1044,
+              0,
+              0
+            ],
+            [
+              0,
+              1140,
+              0,
+              0
+            ],
+            [
+              0,
+              1140,
+              0,
+              0
+            ],
+            [
+              0,
+              636,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205712_gbdt_surface_e6a6",
+    "config": "gbdt_surface",
+    "seed": 42,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.5956,
+        "soft_cons": 0.8375,
+        "hard_cons": 0.6101,
+        "macro_f1": 0.5707,
+        "accuracy": 0.5985,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              88,
+              30,
+              31,
+              25
+            ],
+            [
+              34,
+              135,
+              11,
+              10
+            ],
+            [
+              34,
+              10,
+              135,
+              11
+            ],
+            [
+              33,
+              13,
+              23,
+              37
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205845_gbdt_surface_ee03",
+    "config": "gbdt_surface",
+    "seed": 43,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.5956,
+        "soft_cons": 0.8375,
+        "hard_cons": 0.6101,
+        "macro_f1": 0.5707,
+        "accuracy": 0.5985,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              88,
+              30,
+              31,
+              25
+            ],
+            [
+              34,
+              135,
+              11,
+              10
+            ],
+            [
+              34,
+              10,
+              135,
+              11
+            ],
+            [
+              33,
+              13,
+              23,
+              37
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-210020_gbdt_surface_c01b",
+    "config": "gbdt_surface",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.5897,
+        "soft_cons": 0.8195,
+        "hard_cons": 0.6029,
+        "macro_f1": 0.5622,
+        "accuracy": 0.5939,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              86,
+              30,
+              33,
+              25
+            ],
+            [
+              34,
+              134,
+              12,
+              10
+            ],
+            [
+              30,
+              9,
+              138,
+              13
+            ],
+            [
+              35,
+              14,
+              23,
+              34
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205724_gbdt_surface_t2_c8d7",
+    "config": "gbdt_surface_t2",
+    "seed": 42,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track2": {
+        "weighted_f1": 0.5472,
+        "soft_cons": 0.8556,
+        "hard_cons": 0.5884,
+        "macro_f1": 0.5145,
+        "accuracy": 0.5621,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              69,
+              47,
+              42,
+              16
+            ],
+            [
+              32,
+              141,
+              8,
+              9
+            ],
+            [
+              33,
+              9,
+              138,
+              10
+            ],
+            [
+              40,
+              20,
+              23,
+              23
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205857_gbdt_surface_t2_91e4",
+    "config": "gbdt_surface_t2",
+    "seed": 43,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track2": {
+        "weighted_f1": 0.5472,
+        "soft_cons": 0.8556,
+        "hard_cons": 0.5884,
+        "macro_f1": 0.5145,
+        "accuracy": 0.5621,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              69,
+              47,
+              42,
+              16
+            ],
+            [
+              32,
+              141,
+              8,
+              9
+            ],
+            [
+              33,
+              9,
+              138,
+              10
+            ],
+            [
+              40,
+              20,
+              23,
+              23
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-210032_gbdt_surface_t2_0f7c",
+    "config": "gbdt_surface_t2",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track2": {
+        "weighted_f1": 0.5472,
+        "soft_cons": 0.8556,
+        "hard_cons": 0.5884,
+        "macro_f1": 0.5145,
+        "accuracy": 0.5621,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              69,
+              47,
+              42,
+              16
+            ],
+            [
+              32,
+              141,
+              8,
+              9
+            ],
+            [
+              33,
+              9,
+              138,
+              10
+            ],
+            [
+              40,
+              20,
+              23,
+              23
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205737_gbdt_surface_t3_9a59",
+    "config": "gbdt_surface_t3",
+    "seed": 42,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track3": {
+        "weighted_f1": 0.4996,
+        "soft_cons": 0.852,
+        "hard_cons": 0.5632,
+        "macro_f1": 0.4601,
+        "accuracy": 0.5242,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              53,
+              49,
+              54,
+              18
+            ],
+            [
+              31,
+              140,
+              9,
+              10
+            ],
+            [
+              33,
+              7,
+              139,
+              11
+            ],
+            [
+              39,
+              25,
+              28,
+              14
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205909_gbdt_surface_t3_73a2",
+    "config": "gbdt_surface_t3",
+    "seed": 43,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track3": {
+        "weighted_f1": 0.4996,
+        "soft_cons": 0.852,
+        "hard_cons": 0.5632,
+        "macro_f1": 0.4601,
+        "accuracy": 0.5242,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              53,
+              49,
+              54,
+              18
+            ],
+            [
+              31,
+              140,
+              9,
+              10
+            ],
+            [
+              33,
+              7,
+              139,
+              11
+            ],
+            [
+              39,
+              25,
+              28,
+              14
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-210044_gbdt_surface_t3_ecaf",
+    "config": "gbdt_surface_t3",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track3": {
+        "weighted_f1": 0.4996,
+        "soft_cons": 0.852,
+        "hard_cons": 0.5632,
+        "macro_f1": 0.4601,
+        "accuracy": 0.5242,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              53,
+              49,
+              54,
+              18
+            ],
+            [
+              31,
+              140,
+              9,
+              10
+            ],
+            [
+              33,
+              7,
+              139,
+              11
+            ],
+            [
+              39,
+              25,
+              28,
+              14
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205749_gbdt_surface_t4_4304",
+    "config": "gbdt_surface_t4",
+    "seed": 42,
+    "git_commit": "ecb3f81",
+    "dev": {
+      "track4": {
+        "weighted_f1": 0.4259,
+        "soft_cons": 0.9164,
+        "hard_cons": 0.556,
+        "macro_f1": 0.385,
+        "accuracy": 0.496,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              122,
+              449,
+              431,
+              42
+            ],
+            [
+              112,
+              902,
+              104,
+              22
+            ],
+            [
+              114,
+              107,
+              900,
+              19
+            ],
+            [
+              95,
+              224,
+              277,
+              40
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205921_gbdt_surface_t4_9f15",
+    "config": "gbdt_surface_t4",
+    "seed": 43,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track4": {
+        "weighted_f1": 0.4259,
+        "soft_cons": 0.9164,
+        "hard_cons": 0.556,
+        "macro_f1": 0.385,
+        "accuracy": 0.496,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              122,
+              449,
+              431,
+              42
+            ],
+            [
+              112,
+              902,
+              104,
+              22
+            ],
+            [
+              114,
+              107,
+              900,
+              19
+            ],
+            [
+              95,
+              224,
+              277,
+              40
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-210057_gbdt_surface_t4_bcde",
+    "config": "gbdt_surface_t4",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track4": {
+        "weighted_f1": 0.4303,
+        "soft_cons": 0.9097,
+        "hard_cons": 0.5566,
+        "macro_f1": 0.3898,
+        "accuracy": 0.4977,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              130,
+              440,
+              433,
+              41
+            ],
+            [
+              104,
+              899,
+              102,
+              35
+            ],
+            [
+              110,
+              105,
+              898,
+              27
+            ],
+            [
+              95,
+              223,
+              274,
+              44
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-205924_llm_prompt_zero_59a2",
+    "config": "llm_prompt_zero",
+    "seed": 42,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1994,
+        "soft_cons": 0.5812,
+        "hard_cons": 0.1625,
+        "macro_f1": 0.2013,
+        "accuracy": 0.2591,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              109,
+              0,
+              55,
+              10
+            ],
+            [
+              140,
+              0,
+              33,
+              17
+            ],
+            [
+              120,
+              0,
+              46,
+              24
+            ],
+            [
+              50,
+              0,
+              40,
+              16
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.2309,
+        "soft_cons": 0.426,
+        "hard_cons": 0.1408,
+        "macro_f1": 0.2332,
+        "accuracy": 0.2848,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              96,
+              0,
+              64,
+              14
+            ],
+            [
+              134,
+              0,
+              39,
+              17
+            ],
+            [
+              84,
+              0,
+              70,
+              36
+            ],
+            [
+              36,
+              0,
+              48,
+              22
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.1981,
+        "soft_cons": 0.2563,
+        "hard_cons": 0.0686,
+        "macro_f1": 0.1973,
+        "accuracy": 0.2379,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              54,
+              0,
+              77,
+              43
+            ],
+            [
+              112,
+              0,
+              47,
+              31
+            ],
+            [
+              56,
+              0,
+              80,
+              54
+            ],
+            [
+              22,
+              0,
+              61,
+              23
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.206,
+        "soft_cons": 0.21,
+        "hard_cons": 0.0698,
+        "macro_f1": 0.2078,
+        "accuracy": 0.252,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              300,
+              0,
+              565,
+              179
+            ],
+            [
+              402,
+              0,
+              523,
+              215
+            ],
+            [
+              323,
+              0,
+              546,
+              271
+            ],
+            [
+              127,
+              0,
+              357,
+              152
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-210107_llm_prompt_zero_8457",
+    "config": "llm_prompt_zero",
+    "seed": 43,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1994,
+        "soft_cons": 0.5812,
+        "hard_cons": 0.1625,
+        "macro_f1": 0.2013,
+        "accuracy": 0.2591,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              109,
+              0,
+              55,
+              10
+            ],
+            [
+              140,
+              0,
+              33,
+              17
+            ],
+            [
+              120,
+              0,
+              46,
+              24
+            ],
+            [
+              50,
+              0,
+              40,
+              16
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.2309,
+        "soft_cons": 0.426,
+        "hard_cons": 0.1408,
+        "macro_f1": 0.2332,
+        "accuracy": 0.2848,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              96,
+              0,
+              64,
+              14
+            ],
+            [
+              134,
+              0,
+              39,
+              17
+            ],
+            [
+              84,
+              0,
+              70,
+              36
+            ],
+            [
+              36,
+              0,
+              48,
+              22
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.1981,
+        "soft_cons": 0.2563,
+        "hard_cons": 0.0686,
+        "macro_f1": 0.1973,
+        "accuracy": 0.2379,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              54,
+              0,
+              77,
+              43
+            ],
+            [
+              112,
+              0,
+              47,
+              31
+            ],
+            [
+              56,
+              0,
+              80,
+              54
+            ],
+            [
+              22,
+              0,
+              61,
+              23
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.206,
+        "soft_cons": 0.21,
+        "hard_cons": 0.0698,
+        "macro_f1": 0.2078,
+        "accuracy": 0.252,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              300,
+              0,
+              565,
+              179
+            ],
+            [
+              402,
+              0,
+              523,
+              215
+            ],
+            [
+              323,
+              0,
+              546,
+              271
+            ],
+            [
+              127,
+              0,
+              357,
+              152
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-210228_llm_prompt_zero_09e2",
+    "config": "llm_prompt_zero",
+    "seed": 44,
+    "git_commit": "546aa2d",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1994,
+        "soft_cons": 0.5812,
+        "hard_cons": 0.1625,
+        "macro_f1": 0.2013,
+        "accuracy": 0.2591,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              109,
+              0,
+              55,
+              10
+            ],
+            [
+              140,
+              0,
+              33,
+              17
+            ],
+            [
+              120,
+              0,
+              46,
+              24
+            ],
+            [
+              50,
+              0,
+              40,
+              16
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.2309,
+        "soft_cons": 0.426,
+        "hard_cons": 0.1408,
+        "macro_f1": 0.2332,
+        "accuracy": 0.2848,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              96,
+              0,
+              64,
+              14
+            ],
+            [
+              134,
+              0,
+              39,
+              17
+            ],
+            [
+              84,
+              0,
+              70,
+              36
+            ],
+            [
+              36,
+              0,
+              48,
+              22
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.1981,
+        "soft_cons": 0.2563,
+        "hard_cons": 0.0686,
+        "macro_f1": 0.1973,
+        "accuracy": 0.2379,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              54,
+              0,
+              77,
+              43
+            ],
+            [
+              112,
+              0,
+              47,
+              31
+            ],
+            [
+              56,
+              0,
+              80,
+              54
+            ],
+            [
+              22,
+              0,
+              61,
+              23
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.206,
+        "soft_cons": 0.21,
+        "hard_cons": 0.0698,
+        "macro_f1": 0.2078,
+        "accuracy": 0.252,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              300,
+              0,
+              565,
+              179
+            ],
+            [
+              402,
+              0,
+              523,
+              215
+            ],
+            [
+              323,
+              0,
+              546,
+              271
+            ],
+            [
+              127,
+              0,
+              357,
+              152
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-210419_llm_prompt_few_ba97",
+    "config": "llm_prompt_few",
+    "seed": 42,
+    "git_commit": "80cc191",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.2413,
+        "soft_cons": 0.5199,
+        "hard_cons": 0.2166,
+        "macro_f1": 0.219,
+        "accuracy": 0.3015,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              133,
+              24,
+              17,
+              0
+            ],
+            [
+              145,
+              37,
+              8,
+              0
+            ],
+            [
+              89,
+              72,
+              29,
+              0
+            ],
+            [
+              54,
+              35,
+              17,
+              0
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.2508,
+        "soft_cons": 0.5993,
+        "hard_cons": 0.2527,
+        "macro_f1": 0.2272,
+        "accuracy": 0.3227,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              149,
+              6,
+              19,
+              0
+            ],
+            [
+              156,
+              22,
+              12,
+              0
+            ],
+            [
+              108,
+              40,
+              42,
+              0
+            ],
+            [
+              80,
+              2,
+              24,
+              0
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.2447,
+        "soft_cons": 0.4188,
+        "hard_cons": 0.1516,
+        "macro_f1": 0.2228,
+        "accuracy": 0.2818,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              104,
+              33,
+              37,
+              0
+            ],
+            [
+              140,
+              31,
+              19,
+              0
+            ],
+            [
+              71,
+              69,
+              50,
+              0
+            ],
+            [
+              45,
+              31,
+              29,
+              1
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.2567,
+        "soft_cons": 0.5361,
+        "hard_cons": 0.2082,
+        "macro_f1": 0.2319,
+        "accuracy": 0.3093,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              760,
+              134,
+              150,
+              0
+            ],
+            [
+              794,
+              221,
+              125,
+              0
+            ],
+            [
+              590,
+              306,
+              244,
+              0
+            ],
+            [
+              360,
+              129,
+              147,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-211600_llm_prompt_few_048a",
+    "config": "llm_prompt_few",
+    "seed": 43,
+    "git_commit": "5ec1ae6",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.2894,
+        "soft_cons": 0.5523,
+        "hard_cons": 0.2419,
+        "macro_f1": 0.2611,
+        "accuracy": 0.347,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              131,
+              12,
+              31,
+              0
+            ],
+            [
+              135,
+              28,
+              27,
+              0
+            ],
+            [
+              83,
+              37,
+              70,
+              0
+            ],
+            [
+              39,
+              19,
+              48,
+              0
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.2891,
+        "soft_cons": 0.4007,
+        "hard_cons": 0.2058,
+        "macro_f1": 0.2612,
+        "accuracy": 0.3758,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              125,
+              8,
+              41,
+              0
+            ],
+            [
+              123,
+              8,
+              59,
+              0
+            ],
+            [
+              59,
+              16,
+              115,
+              0
+            ],
+            [
+              40,
+              6,
+              60,
+              0
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.2179,
+        "soft_cons": 0.1047,
+        "hard_cons": 0.0397,
+        "macro_f1": 0.1948,
+        "accuracy": 0.3212,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              42,
+              8,
+              124,
+              0
+            ],
+            [
+              68,
+              3,
+              119,
+              0
+            ],
+            [
+              18,
+              5,
+              167,
+              0
+            ],
+            [
+              14,
+              3,
+              89,
+              0
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.2606,
+        "soft_cons": 0.3105,
+        "hard_cons": 0.1408,
+        "macro_f1": 0.2351,
+        "accuracy": 0.3389,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              549,
+              30,
+              465,
+              0
+            ],
+            [
+              532,
+              51,
+              557,
+              0
+            ],
+            [
+              327,
+              71,
+              742,
+              0
+            ],
+            [
+              188,
+              38,
+              410,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-211810_llm_prompt_few_16dc",
+    "config": "llm_prompt_few",
+    "seed": 44,
+    "git_commit": "ac9486b",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.2145,
+        "soft_cons": 0.7076,
+        "hard_cons": 0.2419,
+        "macro_f1": 0.1953,
+        "accuracy": 0.3015,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              146,
+              5,
+              23,
+              0
+            ],
+            [
+              160,
+              6,
+              24,
+              0
+            ],
+            [
+              134,
+              9,
+              47,
+              0
+            ],
+            [
+              72,
+              4,
+              30,
+              0
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.2446,
+        "soft_cons": 0.639,
+        "hard_cons": 0.2671,
+        "macro_f1": 0.2223,
+        "accuracy": 0.3364,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              154,
+              3,
+              17,
+              0
+            ],
+            [
+              145,
+              7,
+              38,
+              0
+            ],
+            [
+              120,
+              9,
+              61,
+              0
+            ],
+            [
+              64,
+              4,
+              38,
+              0
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.221,
+        "soft_cons": 0.3105,
+        "hard_cons": 0.1047,
+        "macro_f1": 0.1991,
+        "accuracy": 0.3091,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              80,
+              0,
+              94,
+              0
+            ],
+            [
+              115,
+              1,
+              74,
+              0
+            ],
+            [
+              66,
+              1,
+              123,
+              0
+            ],
+            [
+              35,
+              0,
+              71,
+              0
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.2163,
+        "soft_cons": 0.5337,
+        "hard_cons": 0.1895,
+        "macro_f1": 0.1964,
+        "accuracy": 0.2899,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              712,
+              20,
+              312,
+              0
+            ],
+            [
+              721,
+              40,
+              379,
+              0
+            ],
+            [
+              689,
+              55,
+              396,
+              0
+            ],
+            [
+              350,
+              20,
+              266,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  {
+    "run_id": "20261208-212111_hf_seq2seq_flan_full_d91d",
+    "config": "hf_seq2seq_flan_full",
+    "seed": 42,
+    "git_commit": "7439ba8",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.7591,
+        "soft_cons": 0.7653,
+        "hard_cons": 0.7184,
+        "macro_f1": 0.7379,
+        "accuracy": 0.7621,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              123,
+              33,
+              7,
+              11
+            ],
+            [
+              8,
+              171,
+              2,
+              9
+            ],
+            [
+              15,
+              7,
+              152,
+              16
+            ],
+            [
+              17,
+              17,
+              15,
+              57
+            ]
+          ]
+        }
+      }
+    },
+    "training": {
+      "best_epoch": 3,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6586742292768778,
+          "selection_dev_weighted_f1": 0.6235400939339736
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4558052507221189,
+          "selection_dev_weighted_f1": 0.7382925758892952
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.3530710853102331,
+          "selection_dev_weighted_f1": 0.7591018302886715
+        }
+      ]
+    }
+  },
+  {
+    "run_id": "20261208-212258_hf_seq2seq_flan_full_4cac",
+    "config": "hf_seq2seq_flan_full",
+    "seed": 43,
+    "git_commit": "c3f0802",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.7494,
+        "soft_cons": 0.8159,
+        "hard_cons": 0.7365,
+        "macro_f1": 0.7282,
+        "accuracy": 0.75,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              129,
+              25,
+              8,
+              12
+            ],
+            [
+              14,
+              159,
+              3,
+              14
+            ],
+            [
+              17,
+              7,
+              149,
+              17
+            ],
+            [
+              17,
+              15,
+              16,
+              58
+            ]
+          ]
+        }
+      }
+    },
+    "training": {
+      "best_epoch": 3,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6632297453442975,
+          "selection_dev_weighted_f1": 0.6205017085227719
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.45557493257491233,
+          "selection_dev_weighted_f1": 0.7367909514590256
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.3419755326533772,
+          "selection_dev_weighted_f1": 0.7493539594070923
+        }
+      ]
+    }
+  },
+  {
+    "run_id": "20261208-212431_hf_seq2seq_flan_full_3e81",
+    "config": "hf_seq2seq_flan_full",
+    "seed": 44,
+    "git_commit": "c3f0802",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.7321,
+        "soft_cons": 0.8159,
+        "hard_cons": 0.7256,
+        "macro_f1": 0.7089,
+        "accuracy": 0.7348,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              119,
+              31,
+              11,
+              13
+            ],
+            [
+              12,
+              159,
+              6,
+              13
+            ],
+            [
+              13,
+              6,
+              154,
+              17
+            ],
+            [
+              13,
+              21,
+              19,
+              53
+            ]
+          ]
+        }
+      }
+    },
+    "training": {
+      "best_epoch": 3,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6444907657885379,
+          "selection_dev_weighted_f1": 0.6699444222090968
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4286499028923792,
+          "selection_dev_weighted_f1": 0.7269906285260316
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.33829778236907065,
+          "selection_dev_weighted_f1": 0.7321024747055568
+        }
+      ]
+    }
+  },
+  {
+    "run_id": "20261208-220441_hf_seq2seq_mt5_ed27",
+    "config": "hf_seq2seq_mt5",
+    "seed": 42,
+    "git_commit": "c7b2f18",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              174,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              106,
+              0
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              174,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              106,
+              0
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              174,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              106,
+              0
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              1044,
+              0
+            ],
+            [
+              0,
+              0,
+              1140,
+              0
+            ],
+            [
+              0,
+              0,
+              1140,
+              0
+            ],
+            [
+              0,
+              0,
+              636,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "prediction_counts": {
+      "track1": {
+        "BACKWARD_ENTAILMENT": 660
+      },
+      "track2": {
+        "BACKWARD_ENTAILMENT": 660
+      },
+      "track3": {
+        "BACKWARD_ENTAILMENT": 660
+      },
+      "track4": {
+        "BACKWARD_ENTAILMENT": 3960
+      }
+    },
+    "training": {
+      "best_epoch": 1,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.8852725849976123,
+          "selection_dev_weighted_f1": 0.128698752228164
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.696994999983546,
+          "selection_dev_weighted_f1": 0.128698752228164
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6913424361500158,
+          "selection_dev_weighted_f1": 0.11000654022236755
+        }
+      ]
+    },
+    "stopping_policy_note": "Seed42 ran 3 epochs before acceleration; patience1 selects the identical saved best epoch"
+  },
+  {
+    "run_id": "20261208-224904_hf_seq2seq_mt5_c02d",
+    "config": "hf_seq2seq_mt5",
+    "seed": 43,
+    "git_commit": "cc624d5",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              190,
+              0,
+              0
+            ],
+            [
+              0,
+              106,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              1044,
+              0,
+              0
+            ],
+            [
+              0,
+              1140,
+              0,
+              0
+            ],
+            [
+              0,
+              1140,
+              0,
+              0
+            ],
+            [
+              0,
+              636,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "prediction_counts": {
+      "track1": {
+        "FORWARD_ENTAILMENT": 660
+      },
+      "track2": {
+        "FORWARD_ENTAILMENT": 660
+      },
+      "track3": {
+        "FORWARD_ENTAILMENT": 660
+      },
+      "track4": {
+        "FORWARD_ENTAILMENT": 3960
+      }
+    },
+    "training": {
+      "best_epoch": 1,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.8723539439866747,
+          "selection_dev_weighted_f1": 0.128698752228164
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6982534752455349,
+          "selection_dev_weighted_f1": 0.11000654022236755
+        }
+      ]
+    }
+  },
+  {
+    "run_id": "20261208-224938_hf_seq2seq_mt5_8e8e",
+    "config": "hf_seq2seq_mt5",
+    "seed": 44,
+    "git_commit": "932fa44",
+    "dev": {
+      "track1": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              174,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              106,
+              0
+            ]
+          ]
+        }
+      },
+      "track2": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              174,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              106,
+              0
+            ]
+          ]
+        }
+      },
+      "track3": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 660,
+        "n_reversible_pairs": 277,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              174,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              190,
+              0
+            ],
+            [
+              0,
+              0,
+              106,
+              0
+            ]
+          ]
+        }
+      },
+      "track4": {
+        "weighted_f1": 0.1287,
+        "soft_cons": 0.0,
+        "hard_cons": 0.0,
+        "macro_f1": 0.1118,
+        "accuracy": 0.2879,
+        "n_instances": 3960,
+        "n_reversible_pairs": 1662,
+        "confusion_matrix": {
+          "labels": [
+            "EQUIVALENCE",
+            "FORWARD_ENTAILMENT",
+            "BACKWARD_ENTAILMENT",
+            "NEGATIVE_OTHER"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              1044,
+              0
+            ],
+            [
+              0,
+              0,
+              1140,
+              0
+            ],
+            [
+              0,
+              0,
+              1140,
+              0
+            ],
+            [
+              0,
+              0,
+              636,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "prediction_counts": {
+      "track1": {
+        "BACKWARD_ENTAILMENT": 660
+      },
+      "track2": {
+        "BACKWARD_ENTAILMENT": 660
+      },
+      "track3": {
+        "BACKWARD_ENTAILMENT": 660
+      },
+      "track4": {
+        "BACKWARD_ENTAILMENT": 3960
+      }
+    },
+    "training": {
+      "best_epoch": 2,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.0219856687594961,
+          "selection_dev_weighted_f1": 0.11000654022236755
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.6949066181981944,
+          "selection_dev_weighted_f1": 0.128698752228164
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6890028443649292,
+          "selection_dev_weighted_f1": 0.128698752228164
+        }
+      ]
+    }
+  }
+]

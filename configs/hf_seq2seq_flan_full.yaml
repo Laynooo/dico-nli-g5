@@ -1,0 +1,22 @@
+member: 王緯宸
+description: FLAN-T5-base generative ABCD; full T1 train; 3 epochs; AdamW; bf16 training;
+  best dev epoch
+seed: 42
+train_tracks:
+- 1
+eval_tracks:
+- 1
+model:
+  name: hf_seq2seq
+  params:
+    model_name: google/flan-t5-base
+    revision: 7bcac572ce56db69c1ea7c8af255c5d7c9672fc2
+    lr: 5.0e-05
+    epochs: 3
+    batch_size: 32
+    seed: 42
+    mixed_precision: true
+    gradient_checkpointing: false
+inference:
+  symmetric: false
+save_model: true

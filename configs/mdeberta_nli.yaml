@@ -1,0 +1,25 @@
+# NLI 預訓練的 mDeBERTa：起點改成別人已在一般 NLI 資料上訓練好的公開權重，再用官方 train（T1-4）微調
+# 需揭露：MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7（MIT），
+#   訓練資料為 multilingual-nli-26lang-2mil7（MultiNLI、FEVER-NLI、ANLI、LingNLI、WANLI 的機器翻譯）與 XNLI validation
+# 原模型是 3 類分類頭，載入時會重新初始化成 4 類
+# transformers 5.27 可能因頻繁查詢 HuggingFace 而遇到 429：模型下載後設 USE_HUB_KERNELS=NO、HF_HUB_OFFLINE=1
+member: 蔡翔宇
+description: mDeBERTa-v3-base cross-encoder，NLI 預訓練起點（multilingual-nli-2mil7 + XNLI）
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+model:
+  name: hf_cross_encoder
+  params:
+    pretrained: MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7
+    max_len: 64
+    lr: 2.0e-5
+    epochs: 5
+    batch_size: 32
+    warmup_ratio: 0.1
+    consistency_weight: 0.0
+    add_lang_tags: false
+    fp16: true
+inference:
+  symmetric: false
+save_model: true

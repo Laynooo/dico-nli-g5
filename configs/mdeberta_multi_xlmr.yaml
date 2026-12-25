@@ -1,0 +1,21 @@
+# 與 12/14 的 mDeBERTa seed 42 設定一致，預訓練模型改用 XLM-R-base。
+member: 戴治心
+description: XLM-R-base T1–T4 合併訓練（語言標記）
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+model:
+  name: hf_cross_encoder
+  params:
+    pretrained: xlm-roberta-base
+    max_len: 64
+    lr: 3.0e-5
+    epochs: 5
+    batch_size: 32
+    warmup_ratio: 0.1
+    consistency_weight: 0.0
+    add_lang_tags: true
+    fp16: true
+inference:
+  symmetric: false
+save_model: true

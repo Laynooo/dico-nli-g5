@@ -1,0 +1,70 @@
+王緯宸：DiCo-NLI 架構比較交付
+
+所有數字來自團隊 scripts/train.py 的完整 dev 評估。指標為小數，std 採樣本標準差 ddof=1。
+Majority/GBDT 各 track 獨立訓練；LLM fit 不更新權重。所有實驗 symmetric=false。
+GBDT 為 CP1 圖中 11 特徵的重建，不宣稱精確重現未提供的 CP1 原始程式。
+LLM 固定 Qwen2.5-0.5B-Instruct；four-label aliases ABCD conditional softmax；英文提示。
+Seq2seq 最終設定為 hf_seq2seq_flan_full / hf_seq2seq_mt5，最多 3 epochs，以 dev 選 epoch。
+為了加速，mT5 seed43/44 採 early stopping patience=1；seed42 已跑滿3 epochs，但同一早停規則會選到相同的最佳 epoch（另由 manifest 驗證）。
+hf_seq2seq_flan 是早期 1-epoch pilot，獨立列出，不混入最終三 seed 平均。
+config / track / symmetric / seeds / wF1 / SoftCons / HardCons
+gbdt_surface / track1 / False / [42, 43, 44] / 0.5936 ± 0.0034 / 0.8315 ± 0.0104 / 0.6077 ± 0.0042
+gbdt_surface_t2 / track2 / False / [42, 43, 44] / 0.5472 ± 0.0000 / 0.8556 ± 0.0000 / 0.5884 ± 0.0000
+gbdt_surface_t3 / track3 / False / [42, 43, 44] / 0.4996 ± 0.0000 / 0.8520 ± 0.0000 / 0.5632 ± 0.0000
+gbdt_surface_t4 / track4 / False / [42, 43, 44] / 0.4274 ± 0.0025 / 0.9142 ± 0.0039 / 0.5562 ± 0.0003
+hf_seq2seq_flan / track1 / False / [42] / 0.7303 (single seed) / 0.8159 (single seed) / 0.7148 (single seed)
+hf_seq2seq_flan_full / track1 / False / [42, 43, 44] / 0.7469 ± 0.0137 / 0.7990 ± 0.0292 / 0.7268 ± 0.0091
+hf_seq2seq_mt5 / track1 / False / [42, 43, 44] / 0.1287 ± 0.0000 / 0.0000 ± 0.0000 / 0.0000 ± 0.0000
+hf_seq2seq_mt5 / track2 / False / [42, 43, 44] / 0.1287 ± 0.0000 / 0.0000 ± 0.0000 / 0.0000 ± 0.0000
+hf_seq2seq_mt5 / track3 / False / [42, 43, 44] / 0.1287 ± 0.0000 / 0.0000 ± 0.0000 / 0.0000 ± 0.0000
+hf_seq2seq_mt5 / track4 / False / [42, 43, 44] / 0.1287 ± 0.0000 / 0.0000 ± 0.0000 / 0.0000 ± 0.0000
+llm_prompt_few / track1 / False / [42, 43, 44] / 0.2484 ± 0.0380 / 0.5933 ± 0.1003 / 0.2335 ± 0.0146
+llm_prompt_few / track2 / False / [42, 43, 44] / 0.2615 ± 0.0241 / 0.5463 ± 0.1277 / 0.2419 ± 0.0321
+llm_prompt_few / track3 / False / [42, 43, 44] / 0.2279 ± 0.0147 / 0.2780 ± 0.1596 / 0.0987 ± 0.0562
+llm_prompt_few / track4 / False / [42, 43, 44] / 0.2445 ± 0.0245 / 0.4601 ± 0.1296 / 0.1795 ± 0.0348
+llm_prompt_zero / track1 / False / [42, 43, 44] / 0.1994 ± 0.0000 / 0.5812 ± 0.0000 / 0.1625 ± 0.0000
+llm_prompt_zero / track2 / False / [42, 43, 44] / 0.2309 ± 0.0000 / 0.4260 ± 0.0000 / 0.1408 ± 0.0000
+llm_prompt_zero / track3 / False / [42, 43, 44] / 0.1981 ± 0.0000 / 0.2563 ± 0.0000 / 0.0686 ± 0.0000
+llm_prompt_zero / track4 / False / [42, 43, 44] / 0.2060 ± 0.0000 / 0.2100 ± 0.0000 / 0.0698 ± 0.0000
+majority / track1 / False / [42, 43, 44] / 0.1287 ± 0.0000 / 0.0000 ± 0.0000 / 0.0000 ± 0.0000
+majority_t2 / track2 / False / [42, 43, 44] / 0.1287 ± 0.0000 / 0.0000 ± 0.0000 / 0.0000 ± 0.0000
+majority_t3 / track3 / False / [42, 43, 44] / 0.1287 ± 0.0000 / 0.0000 ± 0.0000 / 0.0000 ± 0.0000
+majority_t4 / track4 / False / [42, 43, 44] / 0.1287 ± 0.0000 / 0.0000 ± 0.0000 / 0.0000 ± 0.0000
+Run IDs（對照 results/runs/*.json）：
+20261208-205628_majority_abb4
+20261208-205805_majority_7a33
+20261208-205937_majority_6556
+20261208-205639_majority_t2_5094
+20261208-205818_majority_t2_706c
+20261208-205948_majority_t2_8bd2
+20261208-205650_majority_t3_3eb7
+20261208-205825_majority_t3_85b6
+20261208-205959_majority_t3_10c2
+20261208-205701_majority_t4_381a
+20261208-205833_majority_t4_b016
+20261208-210010_majority_t4_7280
+20261208-205712_gbdt_surface_e6a6
+20261208-205845_gbdt_surface_ee03
+20261208-210020_gbdt_surface_c01b
+20261208-205724_gbdt_surface_t2_c8d7
+20261208-205857_gbdt_surface_t2_91e4
+20261208-210032_gbdt_surface_t2_0f7c
+20261208-205737_gbdt_surface_t3_9a59
+20261208-205909_gbdt_surface_t3_73a2
+20261208-210044_gbdt_surface_t3_ecaf
+20261208-205749_gbdt_surface_t4_4304
+20261208-205921_gbdt_surface_t4_9f15
+20261208-210057_gbdt_surface_t4_bcde
+20261208-205924_llm_prompt_zero_59a2
+20261208-210107_llm_prompt_zero_8457
+20261208-210228_llm_prompt_zero_09e2
+20261208-210419_llm_prompt_few_ba97
+20261208-211600_llm_prompt_few_048a
+20261208-211810_llm_prompt_few_16dc
+20261208-210634_hf_seq2seq_flan_7780
+20261208-212111_hf_seq2seq_flan_full_d91d
+20261208-212258_hf_seq2seq_flan_full_4cac
+20261208-212431_hf_seq2seq_flan_full_3e81
+20261208-220441_hf_seq2seq_mt5_ed27
+20261208-224904_hf_seq2seq_mt5_c02d
+20261208-224938_hf_seq2seq_mt5_8e8e

@@ -1,0 +1,26 @@
+# LoRA 微調 LLM。Qwen3-1.7B 估計 Colab T4 跑得動（還沒在真 GPU 上實測）
+# 換巴斯克文加強版：--set model.params.pretrained=HiTZ/Latxa-Qwen3.5-2B（要 transformers>=5，沒裝加速套件會慢很多）
+# 需揭露模型名稱（都是 Apache 2.0）
+member: 林綖宣
+description: LoRA 微調 LLM，A/B/C/D 四選一
+seed: 42
+train_tracks: [1, 2, 3, 4]
+eval_tracks: [1, 2, 3, 4]
+model:
+  name: hf_llm_lora
+  params:
+    pretrained: Qwen/Qwen3-1.7B
+    lr: 1.0e-4
+    epochs: 2
+    batch_size: 16
+    grad_accum: 1
+    lora_r: 16
+    lora_alpha: 32
+    lora_dropout: 0.05
+    evals_per_epoch: 2
+    dtype: auto
+    gradient_checkpointing: false
+    max_len: 160
+inference:
+  symmetric: false
+save_model: true
