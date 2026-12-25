@@ -1,0 +1,199 @@
+{
+  "run_id": "20261225-060019_lang3_sym_f74d",
+  "member": "林綖宣",
+  "config": "lang3_sym",
+  "model": "ensemble",
+  "description": "prob average",
+  "note": "20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e",
+  "git_commit": "f4fa7bb",
+  "train_seconds": 0,
+  "config_full": {
+    "runs": [
+      "outputs/sym/20261214-020010_mdeberta_multi_lang_3c7f",
+      "outputs/sym/20261214-021250_mdeberta_multi_lang_9c98",
+      "outputs/sym/20261214-022222_mdeberta_multi_lang_892e"
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "inference": {
+      "symmetric": null
+    }
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.8188,
+      "soft_cons": 0.8989,
+      "hard_cons": 0.8484,
+      "macro_f1": 0.7937,
+      "accuracy": 0.8152,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            140,
+            5,
+            5,
+            24
+          ],
+          [
+            7,
+            165,
+            2,
+            16
+          ],
+          [
+            7,
+            2,
+            165,
+            16
+          ],
+          [
+            13,
+            9,
+            16,
+            68
+          ]
+        ]
+      }
+    },
+    "track2": {
+      "weighted_f1": 0.7905,
+      "soft_cons": 0.9134,
+      "hard_cons": 0.8267,
+      "macro_f1": 0.7671,
+      "accuracy": 0.7894,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            136,
+            9,
+            9,
+            20
+          ],
+          [
+            13,
+            161,
+            2,
+            14
+          ],
+          [
+            13,
+            2,
+            161,
+            14
+          ],
+          [
+            13,
+            11,
+            19,
+            63
+          ]
+        ]
+      }
+    },
+    "track3": {
+      "weighted_f1": 0.7788,
+      "soft_cons": 0.8953,
+      "hard_cons": 0.8123,
+      "macro_f1": 0.7531,
+      "accuracy": 0.7758,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            132,
+            8,
+            8,
+            26
+          ],
+          [
+            13,
+            159,
+            2,
+            16
+          ],
+          [
+            13,
+            2,
+            159,
+            16
+          ],
+          [
+            14,
+            13,
+            17,
+            62
+          ]
+        ]
+      }
+    },
+    "track4": {
+      "weighted_f1": 0.7656,
+      "soft_cons": 0.8875,
+      "hard_cons": 0.799,
+      "macro_f1": 0.739,
+      "accuracy": 0.7616,
+      "n_instances": 3960,
+      "n_reversible_pairs": 1662,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            804,
+            45,
+            45,
+            150
+          ],
+          [
+            89,
+            926,
+            13,
+            112
+          ],
+          [
+            89,
+            13,
+            926,
+            112
+          ],
+          [
+            78,
+            77,
+            121,
+            360
+          ]
+        ]
+      }
+    }
+  }
+}

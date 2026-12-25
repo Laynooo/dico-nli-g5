@@ -17,7 +17,7 @@ configs/<實驗>.yaml ──► scripts/train.py ──► models/<方法>.py（
 
 - 模型只拿得到 `text1, text2, text1_lang, text2_lang` 四欄（`dico/data.py::model_inputs`），從程式上擋掉 `pair_id`、資料順序等違規特徵。
 - 標籤順序統一由 `dico/labels.py` 定義：`EQUIVALENCE, FORWARD_ENTAILMENT, BACKWARD_ENTAILMENT, NEGATIVE_OTHER`。
-- `results/runs/` 共 114 筆實驗紀錄。`results/LEADERBOARD.md` 和 `results/SUMMARY.md` 由 `scripts/leaderboard.py`、`scripts/summary.py` 產生。
+- `results/runs/` 共 126 筆實驗紀錄。`results/LEADERBOARD.md` 和 `results/SUMMARY.md` 由 `scripts/leaderboard.py`、`scripts/summary.py` 產生。
 
 ## 2. 成員與程式碼對照
 
@@ -41,8 +41,9 @@ configs/<實驗>.yaml ──► scripts/train.py ──► models/<方法>.py（
 | `models/tfidf_lr.py`、`configs/baseline_tfidf_lr.yaml`、`configs/smoke_test.yaml` | TF-IDF + Logistic Regression baseline |
 | `models/hf_cross_encoder.py`（初版）、`configs/mdeberta.yaml`、`configs/mdeberta_consistency.yaml` | Transformer cross-encoder 初版（含一致性 loss 的程式介面），後續由許逸銘、林綖宣修改與實驗 |
 | `configs/mdeberta_mono_t2.yaml`、`mdeberta_mono_t3.yaml` | 戴治心單語實驗的 config（由蔡翔宇代為 commit） |
-| `scripts/neg_threshold.py`、`scripts/translation_check.py`、`models/hf_translate_en.py`、`models/hf_llm_lora.py` 與對應 config | NEG 閾值、翻成英文再訓練、LoRA 微調的程式；後兩者還沒有訓練結果 |
+| `scripts/neg_threshold.py`、`scripts/translation_check.py`、`models/hf_translate_en.py`、`models/hf_llm_lora.py` 與對應 config | NEG 閾值、翻成英文再訓練、LoRA 微調的程式，由林綖宣、戴治心執行 |
 | `configs/mdeberta_nli.yaml` | 從公開的 NLI 預訓練模型開始微調 |
+| `results/runs/20261225-110307_ens_e1_translate_en_c8d9.json` | E1＋英譯集成，目前分數最高的組合 |
 | `README.md`、`docs/` | 專案說明與網頁 |
 
 ### 許逸銘：mDeBERTa 模型訓練與超參數
@@ -64,7 +65,9 @@ configs/<實驗>.yaml ──► scripts/train.py ──► models/<方法>.py（
 | `notebooks/林綖宣/consistency_methods.md` | 四種一致性方法的說明與完整消融結果 |
 | `notebooks/林綖宣/error_analysis.ipynb` | 錯誤分析：混淆矩陣、EQ↔NEG 錯誤、SoftCons 失敗案例 |
 | `notebooks/林綖宣/order_invariance_debug.md` | 順序檢查沒通過的除錯紀錄 |
-| `results/runs/`（13 筆） | λ × 對稱推論 on/off、Flip on/off、λ=0.1＋lr 3e-5 三個 seed（其中 seed 44 由許逸銘代跑） |
+| `configs/llm_lora.yaml` | 用 LoRA 微調 Qwen3-1.7B（seed 42） |
+| `results/thresholds/` | NEG 閾值在 holdout 上的搜尋結果 |
+| `results/runs/`（18 筆） | λ × 對稱推論 on/off、Flip on/off、λ=0.1＋lr 3e-5 三個 seed（其中 seed 44 由許逸銘代跑）；語言標記集成、NEG 閾值與 LoRA |
 
 ### 戴治心：多語言
 
@@ -76,8 +79,9 @@ configs/<實驗>.yaml ──► scripts/train.py ──► models/<方法>.py（
 | `notebooks/戴治心/CP2_資料前處理與多語設定.md`、`CP2_多語實驗結果.md` | 前處理、多語設定與實驗結果說明 |
 | `notebooks/戴治心/CP3_T4_三種子結果.md`、`t4_final.csv`、`final_report.md` | T4 六個方向的三 seed 結果，以及和 XLM-R 的比較 |
 | `notebooks/戴治心/translation_gate.py`、`translation_gate.csv` | 用 NLLB-200 檢查翻成英文後兩個片語是否還有差別 |
+| `configs/translate_en.yaml`、`notebooks/戴治心/translate_en_results.md` | 翻成英文再微調 DeBERTa-v3，三個 seed 的設定與結果 |
 | `configs/mdeberta_multi_xlmr.yaml` | XLM-R base，合併訓練＋語言標記 |
-| `results/runs/`（7 筆） | T2、T3 單語訓練，合併＋語言標記（seed 42），XLM-R base，以及許逸銘代跑的語言標記三 seed |
+| `results/runs/`（13 筆） | T2、T3 單語訓練，合併＋語言標記（seed 42），XLM-R base，許逸銘代跑的語言標記三 seed，以及英譯三個 seed 和補存權重的重跑 |
 
 ### 王緯宸：架構比較與 Ensemble
 
@@ -94,7 +98,7 @@ configs/<實驗>.yaml ──► scripts/train.py ──► models/<方法>.py（
 | `notebooks/王緯宸/run_flan_encoder_ensemble.py` | 檢查輸入後呼叫 `scripts/ensemble.py` 做 mDeBERTa＋FLAN-T5 集成 |
 | `notebooks/王緯宸/check_saved_seq2seq.py`、`validate_deliverables.py`、`summarize.py` | 驗證權重與紀錄一致、彙整結果 |
 | `notebooks/王緯宸/environment.txt`、`data_sha256.json`、`final_experiment_manifest.json` | 執行環境、資料雜湊、實驗清單（可重現性） |
-| `results/runs/`（55 筆） | 三 seed 架構比較、各種集成（含最後的 E1、E2）、重訓的 seed 42/44 |
+| `results/runs/`（55 筆） | 三 seed 架構比較、各種集成（含 E1、E2）、重訓的 seed 42/44 |
 
 ## 3. 怎麼執行
 

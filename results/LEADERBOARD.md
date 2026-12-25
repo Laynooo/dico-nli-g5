@@ -6,12 +6,22 @@
 
 | HardCons | SoftCons | wF1 | 模型 | config | 成員 | 對稱推論 | 備註 | run_id |
 |---:|---:|---:|---|---|---|---|---|---|
+| 0.8845 | 0.9495 | 0.7937 | neg_threshold | neg_ens_sym | 林綖宣 | ✓ | 20261225-060019_lang3_sym_f74d + 20261225-061758_neg_mdeberta_multi_lang.json | `20261225-063206_neg_ens_sym_f096` |
+| 0.8700 | 0.9206 | 0.8106 | neg_threshold | neg_ens_plain | 林綖宣 |  | 20261225-055849_lang3_plain_853b + 20261225-061758_neg_mdeberta_multi_lang.json | `20261225-063203_neg_ens_plain_86a2` |
+| 0.8592 | 0.8917 | 0.8389 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-072500_translate_en_7135` |
+| 0.8592 | 0.8917 | 0.8389 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 43 | `20261225-085040_translate_en_c3a8` |
 | 0.8556 | 0.9025 | 0.8265 | ensemble | ens_mdeberta_flan_multi | 王緯宸 |  | 20261212-214946_hf_cross_encoder_wang_ensemble_8bc1 + 20261212-213330_hf_seq2seq_flan_multi_1129 | `20261212-220744_ens_mdeberta_flan_multi_d1b1` |
 | 0.8556 | 0.8953 | 0.8288 | ensemble | ens_final_e1 | 王緯宸 |  | Plain, equal per-model weights. 20261221-225822_mdeberta_7356 + 20261213-170539_mdeberta_0641 + 20261221-230602_mdeberta_bff6 + 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261221-231358_ens_final_e1_f265` |
 | 0.8556 | 0.8953 | 0.8307 | ensemble | ens_final_e2 | 王緯宸 |  | Plain, equal per-model weights. 20261221-225822_mdeberta_7356 + 20261213-170539_mdeberta_0641 + 20261221-230602_mdeberta_bff6 + 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e + 20261214-141121_mdeberta_cons01_020d + 20261215-135412_mdeberta_cons01_03ad + 20261215-135150_mdeberta_consistency_a5e9 | `20261221-231402_ens_final_e2_3e91` |
+| 0.8556 | 0.8917 | 0.8350 | ensemble | ens_e1_translate_en | 蔡翔宇 |  | E1 的 6 個模型 + translate_en seed 42/43/44。mdeberta 20261221-225822_7356, 20261213-170539_0641, 20261221-230602_bff6; 語言標記三 seed 用 20261225-055849_lang3_plain_853b（權重 3）; translate_en 20261225-071159_91a5, 072500_7135, 073438_9e1f | `20261225-110307_ens_e1_translate_en_c8d9` |
 | 0.8520 | 0.8953 | 0.8247 | hf_cross_encoder | hf_cross_encoder_wang_ensemble | 王緯宸 |  | Independent local run for ensemble; base settings from 20261209-020747_mdeberta_b71b; FP32, batch16 grad_accum2, eval batch32; snapshot a0484667b22365f84929a935b5e50a51f71f159d | `20261212-214946_hf_cross_encoder_wang_ensemble_8bc1` |
+| 0.8484 | 0.8989 | 0.8188 | ensemble | lang3_sym | 林綖宣 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261225-060019_lang3_sym_f74d` |
+| 0.8484 | 0.8881 | 0.8352 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-071159_translate_en_91a5` |
+| 0.8484 | 0.8881 | 0.8352 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 42 | `20261225-083849_translate_en_5784` |
 | 0.8448 | 0.8953 | 0.8116 | hf_cross_encoder | mdeberta_cons01 | 林綖宣 | ✓ | lin: cons01 lr3e-5 sym on RTX4060 eval_bs1 | `20261214-141121_mdeberta_cons01_020d` |
 | 0.8448 | 0.8917 | 0.8204 | ensemble | ens_mdeberta_multi_lang_3seed_cons01 | 王緯宸 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e + 20261214-141121_mdeberta_cons01_020d | `20261214-232647_ens_mdeberta_multi_lang_3seed_cons01_0e25` |
+| 0.8448 | 0.8917 | 0.8154 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-073438_translate_en_9e1f` |
+| 0.8448 | 0.8917 | 0.8154 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 44 | `20261225-085929_translate_en_3001` |
 | 0.8412 | 0.9061 | 0.8023 | hf_cross_encoder | mdeberta_cons01 | 林綖宣 | ✓ | lin: cons01 on | `20261212-104033_mdeberta_cons01_d86f` |
 | 0.8375 | 0.8953 | 0.8053 | hf_cross_encoder | mdeberta | 林綖宣 | ✓ | lin: sym on | `20261212-091002_mdeberta_535f` |
 | 0.8375 | 0.8773 | 0.8246 | hf_cross_encoder | mdeberta_multi_lang | 戴治心 |  | CP2 seed 42; Colab T4; snapshot 5893374 with float32 model initialization | `20261213-113158_mdeberta_multi_lang_4d8f` |
@@ -21,6 +31,7 @@
 | 0.8339 | 0.9097 | 0.8040 | hf_cross_encoder | mdeberta_consistency | 林綖宣 | ✓ | cons_lambda=0.1 lr=3e-5 sym=true ebs=1 seed=44 | `20261215-135150_mdeberta_consistency_a5e9` |
 | 0.8339 | 0.8881 | 0.8137 | hf_cross_encoder | mdeberta | 王緯宸 |  | Final ensemble input: plain seed 44 local retrain; original checkpoint not accessible | `20261221-230602_mdeberta_bff6` |
 | 0.8303 | 0.8736 | 0.8174 | ensemble | ens_mdeberta_multi_lang_3seed | 王緯宸 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261214-232643_ens_mdeberta_multi_lang_3seed_553e` |
+| 0.8303 | 0.8736 | 0.8174 | ensemble | lang3_plain | 林綖宣 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261225-055849_lang3_plain_853b` |
 | 0.8267 | 0.8700 | 0.8124 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=3e-5 ep=5 | `20261213-025546_mdeberta_456c` |
 | 0.8267 | 0.8700 | 0.8124 | hf_cross_encoder | mdeberta | 許逸銘 |  | best lr=3e-5 ep=5 seed=42 | `20261213-165356_mdeberta_0c27` |
 | 0.8267 | 0.8881 | 0.8074 | hf_cross_encoder | mdeberta | 許逸銘 |  | best lr=3e-5 ep=5 seed=44 | `20261213-171645_mdeberta_6eab` |
@@ -41,6 +52,7 @@
 | 0.8014 | 0.8520 | 0.8038 | hf_cross_encoder | mdeberta_cons10 | 林綖宣 |  | lin: cons10 off RTX4060 eval_bs1 | `20261213-130336_mdeberta_cons10_691c` |
 | 0.7978 | 0.8448 | 0.8099 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=3e-5 ep=3 | `20261213-024707_mdeberta_93c5` |
 | 0.7942 | 0.8448 | 0.8001 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=2e-5 ep=3 | `20261213-020736_mdeberta_0f96` |
+| 0.7906 | 0.8123 | 0.8170 | hf_llm_lora | llm_lora | 林綖宣 |  | LoRA 微調 LLM，A/B/C/D 四選一 | `20261225-070513_llm_lora_f332` |
 | 0.7834 | 0.8484 | 0.7735 | hf_cross_encoder | xlmr_large | 許逸銘 |  | xlmr-large lr=1e-5 ep=5 bs=16 ga=2 seed=42 | `20261222-022500_xlmr_large_835f` |
 | 0.7798 | 0.8195 | 0.8120 | hf_cross_encoder | mdeberta_flip | 林綖宣 |  | lin: flip sym off RTX4060 eval_bs1 | `20261214-084011_mdeberta_flip_24a2` |
 | 0.7762 | 0.8339 | 0.7774 | hf_seq2seq | hf_seq2seq_flan_multi | 王緯宸 |  | Week 2 FLAN-T5 pooled train and dev tracks 1-4; saved model; seed42 | `20261212-213330_hf_seq2seq_flan_multi_1129` |
@@ -81,11 +93,17 @@
 
 | HardCons | SoftCons | wF1 | 模型 | config | 成員 | 對稱推論 | 備註 | run_id |
 |---:|---:|---:|---|---|---|---|---|---|
+| 0.8592 | 0.9711 | 0.7609 | neg_threshold | neg_ens_sym | 林綖宣 | ✓ | 20261225-060019_lang3_sym_f74d + 20261225-061758_neg_mdeberta_multi_lang.json | `20261225-063206_neg_ens_sym_f096` |
+| 0.8484 | 0.9278 | 0.7725 | neg_threshold | neg_ens_plain | 林綖宣 |  | 20261225-055849_lang3_plain_853b + 20261225-061758_neg_mdeberta_multi_lang.json | `20261225-063203_neg_ens_plain_86a2` |
+| 0.8339 | 0.8845 | 0.8186 | ensemble | ens_e1_translate_en | 蔡翔宇 |  | E1 的 6 個模型 + translate_en seed 42/43/44。mdeberta 20261221-225822_7356, 20261213-170539_0641, 20261221-230602_bff6; 語言標記三 seed 用 20261225-055849_lang3_plain_853b（權重 3）; translate_en 20261225-071159_91a5, 072500_7135, 073438_9e1f | `20261225-110307_ens_e1_translate_en_c8d9` |
 | 0.8303 | 0.9134 | 0.7864 | hf_cross_encoder | mdeberta_cons01 | 林綖宣 | ✓ | lin: cons01 on | `20261212-104033_mdeberta_cons01_d86f` |
+| 0.8267 | 0.9134 | 0.7905 | ensemble | lang3_sym | 林綖宣 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261225-060019_lang3_sym_f74d` |
 | 0.8231 | 0.8881 | 0.7945 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=3e-5 ep=5 | `20261213-025546_mdeberta_456c` |
 | 0.8231 | 0.8881 | 0.7945 | hf_cross_encoder | mdeberta | 許逸銘 |  | best lr=3e-5 ep=5 seed=42 | `20261213-165356_mdeberta_0c27` |
 | 0.8231 | 0.8953 | 0.7883 | hf_cross_encoder | mdeberta_multi_lang | 戴治心 |  | multi_lang lr=3e-5 ep=5 seed=44 | `20261214-022222_mdeberta_multi_lang_892e` |
+| 0.8231 | 0.8736 | 0.8061 | hf_llm_lora | llm_lora | 林綖宣 |  | LoRA 微調 LLM，A/B/C/D 四選一 | `20261225-070513_llm_lora_f332` |
 | 0.8195 | 0.9097 | 0.7817 | hf_cross_encoder | mdeberta_consistency | 林綖宣 | ✓ | cons_lambda=0.1 lr=3e-5 sym=true ebs=1 seed=44 | `20261215-135150_mdeberta_consistency_a5e9` |
+| 0.8195 | 0.8845 | 0.7959 | ensemble | lang3_plain | 林綖宣 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261225-055849_lang3_plain_853b` |
 | 0.8159 | 0.8809 | 0.7945 | ensemble | ens_mdeberta_multi_lang_3seed | 王緯宸 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261214-232643_ens_mdeberta_multi_lang_3seed_553e` |
 | 0.8159 | 0.8881 | 0.7900 | ensemble | ens_mdeberta_multi_lang_3seed_cons01 | 王緯宸 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e + 20261214-141121_mdeberta_cons01_020d | `20261214-232647_ens_mdeberta_multi_lang_3seed_cons01_0e25` |
 | 0.8123 | 0.8845 | 0.7744 | ensemble | ens_mdeberta_flan_multi | 王緯宸 |  | 20261212-214946_hf_cross_encoder_wang_ensemble_8bc1 + 20261212-213330_hf_seq2seq_flan_multi_1129 | `20261212-220744_ens_mdeberta_flan_multi_d1b1` |
@@ -105,14 +123,20 @@
 | 0.7942 | 0.8773 | 0.7678 | hf_cross_encoder | mdeberta_cons10 | 林綖宣 | ✓ | lin: cons10 on RTX4060 eval_bs1 | `20261214-004533_mdeberta_cons10_e5d8` |
 | 0.7906 | 0.8592 | 0.7846 | hf_cross_encoder | mdeberta_multi_lang | 戴治心 |  | multi_lang lr=3e-5 ep=5 seed=43 | `20261214-021250_mdeberta_multi_lang_9c98` |
 | 0.7906 | 0.8736 | 0.7672 | hf_cross_encoder | mdeberta | 王緯宸 |  | Final ensemble input: plain seed 44 local retrain; original checkpoint not accessible | `20261221-230602_mdeberta_bff6` |
+| 0.7870 | 0.8448 | 0.7794 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-073438_translate_en_9e1f` |
+| 0.7870 | 0.8448 | 0.7794 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 44 | `20261225-085929_translate_en_3001` |
 | 0.7834 | 0.8700 | 0.7702 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=1e-5 ep=5 | `20261213-023247_mdeberta_98d8` |
 | 0.7834 | 0.8700 | 0.7852 | hf_cross_encoder | mdeberta_flip | 林綖宣 | ✓ | lin: flip sym on RTX4060 eval_bs1 | `20261214-111015_mdeberta_flip_3f56` |
+| 0.7798 | 0.8448 | 0.7810 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-072500_translate_en_7135` |
+| 0.7798 | 0.8448 | 0.7810 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 43 | `20261225-085040_translate_en_c3a8` |
 | 0.7762 | 0.8881 | 0.7482 | hf_cross_encoder | mdeberta | 林綖宣 | ✓ | lin: sym on | `20261212-091002_mdeberta_535f` |
 | 0.7762 | 0.8700 | 0.7611 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=1e-5 ep=3 | `20261213-022403_mdeberta_eb59` |
 | 0.7690 | 0.8375 | 0.7720 | hf_cross_encoder | mdeberta_cons05 | 林綖宣 |  | lin: cons05 off RTX4060 eval_bs1 | `20261213-001502_mdeberta_cons05_094e` |
 | 0.7690 | 0.8267 | 0.7788 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=3e-5 ep=3 | `20261213-024707_mdeberta_93c5` |
 | 0.7690 | 0.8448 | 0.7625 | hf_cross_encoder | mdeberta_cons10 | 林綖宣 |  | lin: cons10 off RTX4060 eval_bs1 | `20261213-130336_mdeberta_cons10_691c` |
 | 0.7690 | 0.8484 | 0.7690 | hf_cross_encoder | mdeberta | 王緯宸 |  | Final ensemble input: plain seed 42 local retrain; original checkpoint not accessible | `20261221-225822_mdeberta_7356` |
+| 0.7690 | 0.8412 | 0.7798 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-071159_translate_en_91a5` |
+| 0.7690 | 0.8412 | 0.7798 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 42 | `20261225-083849_translate_en_5784` |
 | 0.7653 | 0.8303 | 0.7685 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=2e-5 ep=3 | `20261213-020736_mdeberta_0f96` |
 | 0.7581 | 0.8339 | 0.7735 | hf_cross_encoder | mdeberta_flip | 林綖宣 |  | lin: flip sym off RTX4060 eval_bs1 | `20261214-084011_mdeberta_flip_24a2` |
 | 0.7509 | 0.8412 | 0.7449 | hf_cross_encoder | mdeberta | 林綖宣 |  | lin: sym off | `20261212-083221_mdeberta_1201` |
@@ -149,12 +173,17 @@
 
 | HardCons | SoftCons | wF1 | 模型 | config | 成員 | 對稱推論 | 備註 | run_id |
 |---:|---:|---:|---|---|---|---|---|---|
+| 0.8556 | 0.9531 | 0.7512 | neg_threshold | neg_ens_sym | 林綖宣 | ✓ | 20261225-060019_lang3_sym_f74d + 20261225-061758_neg_mdeberta_multi_lang.json | `20261225-063206_neg_ens_sym_f096` |
+| 0.8339 | 0.9242 | 0.7541 | neg_threshold | neg_ens_plain | 林綖宣 |  | 20261225-055849_lang3_plain_853b + 20261225-061758_neg_mdeberta_multi_lang.json | `20261225-063203_neg_ens_plain_86a2` |
+| 0.8123 | 0.8953 | 0.7788 | ensemble | lang3_sym | 林綖宣 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261225-060019_lang3_sym_f74d` |
 | 0.8087 | 0.8917 | 0.7751 | hf_cross_encoder | mdeberta_consistency | 林綖宣 | ✓ | cons_lambda=0.1 lr=3e-5 sym=true ebs=1 seed=44 | `20261215-135150_mdeberta_consistency_a5e9` |
 | 0.7978 | 0.8592 | 0.7947 | hf_cross_encoder | mdeberta | 許逸銘 |  | best lr=3e-5 ep=5 seed=43 | `20261213-170539_mdeberta_0641` |
 | 0.7978 | 0.8700 | 0.7735 | hf_cross_encoder | mdeberta_cons10 | 林綖宣 | ✓ | lin: cons10 on RTX4060 eval_bs1 | `20261214-004533_mdeberta_cons10_e5d8` |
 | 0.7978 | 0.8628 | 0.7764 | hf_cross_encoder | mdeberta_multi_lang | 戴治心 |  | multi_lang lr=3e-5 ep=5 seed=44 | `20261214-022222_mdeberta_multi_lang_892e` |
+| 0.7942 | 0.8520 | 0.7874 | ensemble | ens_e1_translate_en | 蔡翔宇 |  | E1 的 6 個模型 + translate_en seed 42/43/44。mdeberta 20261221-225822_7356, 20261213-170539_0641, 20261221-230602_bff6; 語言標記三 seed 用 20261225-055849_lang3_plain_853b（權重 3）; translate_en 20261225-071159_91a5, 072500_7135, 073438_9e1f | `20261225-110307_ens_e1_translate_en_c8d9` |
 | 0.7906 | 0.8700 | 0.7798 | ensemble | ens_mdeberta_multi_lang_3seed | 王緯宸 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261214-232643_ens_mdeberta_multi_lang_3seed_553e` |
 | 0.7906 | 0.8592 | 0.7749 | hf_cross_encoder | mdeberta_nli | 蔡翔宇 |  | NLI init seed 42, RTX 4060 | `20261225-034645_mdeberta_nli_174b` |
+| 0.7906 | 0.8700 | 0.7798 | ensemble | lang3_plain | 林綖宣 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261225-055849_lang3_plain_853b` |
 | 0.7870 | 0.8953 | 0.7549 | hf_cross_encoder | mdeberta | 林綖宣 | ✓ | lin: sym on | `20261212-091002_mdeberta_535f` |
 | 0.7870 | 0.8628 | 0.7717 | hf_cross_encoder | mdeberta_multi_lang | 戴治心 |  | multi_lang lr=3e-5 ep=5 seed=43 | `20261214-021250_mdeberta_multi_lang_9c98` |
 | 0.7870 | 0.8556 | 0.7785 | ensemble | ens_final_e1 | 王緯宸 |  | Plain, equal per-model weights. 20261221-225822_mdeberta_7356 + 20261213-170539_mdeberta_0641 + 20261221-230602_mdeberta_bff6 + 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261221-231358_ens_final_e1_f265` |
@@ -173,19 +202,26 @@
 | 0.7726 | 0.8556 | 0.7606 | ensemble | ens_mdeberta_flan_multi | 王緯宸 |  | 20261212-214946_hf_cross_encoder_wang_ensemble_8bc1 + 20261212-213330_hf_seq2seq_flan_multi_1129 | `20261212-220744_ens_mdeberta_flan_multi_d1b1` |
 | 0.7653 | 0.8592 | 0.7540 | hf_cross_encoder | mdeberta | 林綖宣 |  | lin: sym off | `20261212-083221_mdeberta_1201` |
 | 0.7617 | 0.8448 | 0.7550 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=1e-5 ep=5 | `20261213-023247_mdeberta_98d8` |
+| 0.7617 | 0.8375 | 0.7520 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-072500_translate_en_7135` |
+| 0.7617 | 0.8375 | 0.7520 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 43 | `20261225-085040_translate_en_c3a8` |
 | 0.7581 | 0.8303 | 0.7481 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=1e-5 ep=3 | `20261213-022403_mdeberta_eb59` |
 | 0.7581 | 0.8448 | 0.7580 | hf_cross_encoder | mdeberta_multi_lang | 戴治心 |  | multi_lang lr=3e-5 ep=5 seed=42 | `20261214-020010_mdeberta_multi_lang_3c7f` |
 | 0.7581 | 0.8303 | 0.7550 | hf_cross_encoder | mdeberta_flip | 林綖宣 | ✓ | lin: flip sym on RTX4060 eval_bs1 | `20261214-111015_mdeberta_flip_3f56` |
 | 0.7545 | 0.8448 | 0.7447 | hf_cross_encoder | mdeberta | 許逸銘 |  | baseline T1-4 | `20261209-020747_mdeberta_b71b` |
 | 0.7545 | 0.8087 | 0.7596 | hf_cross_encoder | mdeberta_flip | 林綖宣 |  | lin: flip sym off RTX4060 eval_bs1 | `20261214-084011_mdeberta_flip_24a2` |
+| 0.7545 | 0.8520 | 0.7441 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-073438_translate_en_9e1f` |
+| 0.7545 | 0.8520 | 0.7441 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 44 | `20261225-085929_translate_en_3001` |
 | 0.7509 | 0.8267 | 0.7567 | hf_cross_encoder | mdeberta_cons05 | 林綖宣 |  | lin: cons05 off RTX4060 eval_bs1 | `20261213-001502_mdeberta_cons05_094e` |
 | 0.7509 | 0.8267 | 0.7609 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=3e-5 ep=5 | `20261213-025546_mdeberta_456c` |
 | 0.7509 | 0.8267 | 0.7609 | hf_cross_encoder | mdeberta | 許逸銘 |  | best lr=3e-5 ep=5 seed=42 | `20261213-165356_mdeberta_0c27` |
 | 0.7509 | 0.8195 | 0.7569 | hf_cross_encoder | mdeberta | 王緯宸 |  | Final ensemble input: plain seed 42 local retrain; original checkpoint not accessible | `20261221-225822_mdeberta_7356` |
+| 0.7509 | 0.8267 | 0.7514 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-071159_translate_en_91a5` |
+| 0.7509 | 0.8267 | 0.7514 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 42 | `20261225-083849_translate_en_5784` |
 | 0.7473 | 0.8195 | 0.7408 | hf_cross_encoder | mdeberta_cons01 | 林綖宣 |  | lin: cons01 off | `20261212-094507_mdeberta_cons01_c950` |
 | 0.7401 | 0.8267 | 0.7595 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=3e-5 ep=3 | `20261213-024707_mdeberta_93c5` |
 | 0.7148 | 0.7906 | 0.7379 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=2e-5 ep=3 | `20261213-020736_mdeberta_0f96` |
 | 0.7148 | 0.8014 | 0.7223 | hf_cross_encoder | xlmr_large | 許逸銘 |  | xlmr-large lr=1e-5 ep=5 bs=16 ga=2 seed=42 | `20261222-022500_xlmr_large_835f` |
+| 0.7112 | 0.7978 | 0.7268 | hf_llm_lora | llm_lora | 林綖宣 |  | LoRA 微調 LLM，A/B/C/D 四選一 | `20261225-070513_llm_lora_f332` |
 | 0.6787 | 0.9531 | 0.5679 | ensemble | ens_gbdt_tfidf_sym | 蔡翔宇 |  | 20261209-013947_gbdt_surface_t3_c37f + 20261209-013952_baseline_tfidf_lr_9c4a | `20261209-014057_ens_gbdt_tfidf_sym_2e11` |
 | 0.6787 | 0.8123 | 0.6531 | hf_cross_encoder | mdeberta_multi_xlmr | 戴治心 |  | CP3 XLM-R architecture comparison, seed 42, Colab GPU, snapshot 5893374 with float32 model initialization | `20261215-082944_mdeberta_multi_xlmr_04f6` |
 | 0.6390 | 0.9061 | 0.5457 | tfidf_lr | baseline_tfidf_lr | 蔡翔宇 | ✓ | per-track T3 sym=true | `20261208-101500_baseline_tfidf_lr_a784` |
@@ -216,17 +252,28 @@
 
 | HardCons | SoftCons | wF1 | 模型 | config | 成員 | 對稱推論 | 備註 | run_id |
 |---:|---:|---:|---|---|---|---|---|---|
+| 0.8556 | 0.9693 | 0.7470 | neg_threshold | neg_ens_sym | 林綖宣 | ✓ | 20261225-060019_lang3_sym_f74d + 20261225-061758_neg_mdeberta_multi_lang.json | `20261225-063206_neg_ens_sym_f096` |
+| 0.8303 | 0.9266 | 0.7507 | neg_threshold | neg_ens_plain | 林綖宣 |  | 20261225-055849_lang3_plain_853b + 20261225-061758_neg_mdeberta_multi_lang.json | `20261225-063203_neg_ens_plain_86a2` |
+| 0.7996 | 0.8646 | 0.7890 | ensemble | ens_e1_translate_en | 蔡翔宇 |  | E1 的 6 個模型 + translate_en seed 42/43/44。mdeberta 20261221-225822_7356, 20261213-170539_0641, 20261221-230602_bff6; 語言標記三 seed 用 20261225-055849_lang3_plain_853b（權重 3）; translate_en 20261225-071159_91a5, 072500_7135, 073438_9e1f | `20261225-110307_ens_e1_translate_en_c8d9` |
+| 0.7990 | 0.8875 | 0.7656 | ensemble | lang3_sym | 林綖宣 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261225-060019_lang3_sym_f74d` |
 | 0.7984 | 0.8923 | 0.7627 | hf_cross_encoder | mdeberta_consistency | 林綖宣 | ✓ | cons_lambda=0.1 lr=3e-5 sym=true ebs=1 seed=44 | `20261215-135150_mdeberta_consistency_a5e9` |
+| 0.7864 | 0.8616 | 0.7721 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-073438_translate_en_9e1f` |
+| 0.7864 | 0.8616 | 0.7721 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 44 | `20261225-085929_translate_en_3001` |
 | 0.7858 | 0.8604 | 0.7577 | hf_cross_encoder | mdeberta_multi_lang | 戴治心 |  | multi_lang lr=3e-5 ep=5 seed=44 | `20261214-022222_mdeberta_multi_lang_892e` |
 | 0.7822 | 0.8923 | 0.7451 | hf_cross_encoder | mdeberta_cons01 | 林綖宣 | ✓ | lin: cons01 on | `20261212-104033_mdeberta_cons01_d86f` |
 | 0.7810 | 0.8730 | 0.7565 | hf_cross_encoder | mdeberta_cons01 | 林綖宣 | ✓ | lin: cons01 lr3e-5 sym on RTX4060 eval_bs1 | `20261214-141121_mdeberta_cons01_020d` |
 | 0.7810 | 0.8556 | 0.7676 | ensemble | ens_final_e2 | 王緯宸 |  | Plain, equal per-model weights. 20261221-225822_mdeberta_7356 + 20261213-170539_mdeberta_0641 + 20261221-230602_mdeberta_bff6 + 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e + 20261214-141121_mdeberta_cons01_020d + 20261215-135412_mdeberta_cons01_03ad + 20261215-135150_mdeberta_consistency_a5e9 | `20261221-231402_ens_final_e2_3e91` |
+| 0.7798 | 0.8580 | 0.7659 | ensemble | lang3_plain | 林綖宣 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261225-055849_lang3_plain_853b` |
 | 0.7792 | 0.8580 | 0.7655 | ensemble | ens_mdeberta_multi_lang_3seed | 王緯宸 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261214-232643_ens_mdeberta_multi_lang_3seed_553e` |
 | 0.7792 | 0.8658 | 0.7587 | ensemble | ens_mdeberta_multi_lang_3seed_cons01 | 王緯宸 |  | 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e + 20261214-141121_mdeberta_cons01_020d | `20261214-232647_ens_mdeberta_multi_lang_3seed_cons01_0e25` |
+| 0.7792 | 0.8448 | 0.7851 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-071159_translate_en_91a5` |
+| 0.7792 | 0.8448 | 0.7851 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 42 | `20261225-083849_translate_en_5784` |
 | 0.7768 | 0.8676 | 0.7497 | hf_cross_encoder | hf_cross_encoder_wang_ensemble | 王緯宸 |  | Independent local run for ensemble; base settings from 20261209-020747_mdeberta_b71b; FP32, batch16 grad_accum2, eval batch32; snapshot a0484667b22365f84929a935b5e50a51f71f159d | `20261212-214946_hf_cross_encoder_wang_ensemble_8bc1` |
 | 0.7768 | 0.8688 | 0.7480 | ensemble | ens_mdeberta_flan_multi | 王緯宸 |  | 20261212-214946_hf_cross_encoder_wang_ensemble_8bc1 + 20261212-213330_hf_seq2seq_flan_multi_1129 | `20261212-220744_ens_mdeberta_flan_multi_d1b1` |
 | 0.7768 | 0.8532 | 0.7660 | ensemble | ens_final_e1 | 王緯宸 |  | Plain, equal per-model weights. 20261221-225822_mdeberta_7356 + 20261213-170539_mdeberta_0641 + 20261221-230602_mdeberta_bff6 + 20261214-020010_mdeberta_multi_lang_3c7f + 20261214-021250_mdeberta_multi_lang_9c98 + 20261214-022222_mdeberta_multi_lang_892e | `20261221-231358_ens_final_e1_f265` |
 | 0.7738 | 0.8562 | 0.7650 | hf_cross_encoder | mdeberta_multi_lang | 戴治心 |  | CP2 seed 42; Colab T4; snapshot 5893374 with float32 model initialization | `20261213-113158_mdeberta_multi_lang_4d8f` |
+| 0.7720 | 0.8345 | 0.7768 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final e0f8d17 Colab T4 | `20261225-072500_translate_en_7135` |
+| 0.7720 | 0.8345 | 0.7768 | hf_translate_en | translate_en | 戴治心 |  | G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 43 | `20261225-085040_translate_en_c3a8` |
 | 0.7696 | 0.8791 | 0.7412 | hf_cross_encoder | mdeberta | 林綖宣 | ✓ | lin: sym on | `20261212-091002_mdeberta_535f` |
 | 0.7641 | 0.8628 | 0.7399 | hf_cross_encoder | mdeberta_cons01 | 林綖宣 | ✓ | lin: cons01 lr3e-5 sym on seed43 eval_bs1 | `20261215-135412_mdeberta_cons01_03ad` |
 | 0.7629 | 0.8472 | 0.7512 | hf_cross_encoder | mdeberta | 許逸銘 |  | best lr=3e-5 ep=5 seed=44 | `20261213-171645_mdeberta_6eab` |
@@ -252,6 +299,7 @@
 | 0.7094 | 0.7840 | 0.7406 | hf_cross_encoder | mdeberta_flip | 林綖宣 |  | lin: flip sym off RTX4060 eval_bs1 | `20261214-084011_mdeberta_flip_24a2` |
 | 0.7052 | 0.7858 | 0.7398 | hf_cross_encoder | mdeberta | 許逸銘 |  | grid lr=3e-5 ep=3 | `20261213-024707_mdeberta_93c5` |
 | 0.6871 | 0.7852 | 0.6997 | hf_cross_encoder | xlmr_large | 許逸銘 |  | xlmr-large lr=1e-5 ep=5 bs=16 ga=2 seed=42 | `20261222-022500_xlmr_large_835f` |
+| 0.6817 | 0.7419 | 0.7198 | hf_llm_lora | llm_lora | 林綖宣 |  | LoRA 微調 LLM，A/B/C/D 四選一 | `20261225-070513_llm_lora_f332` |
 | 0.6474 | 0.9513 | 0.5417 | ensemble | ens_gbdt_tfidf_sym | 蔡翔宇 |  | 20261209-014012_gbdt_surface_t4_4292 + 20261209-014024_baseline_tfidf_lr_d26b | `20261209-014059_ens_gbdt_tfidf_sym_a58b` |
 | 0.6384 | 0.7822 | 0.6318 | hf_cross_encoder | mdeberta_multi_xlmr | 戴治心 |  | CP3 XLM-R architecture comparison, seed 42, Colab GPU, snapshot 5893374 with float32 model initialization | `20261215-082944_mdeberta_multi_xlmr_04f6` |
 | 0.6203 | 0.7521 | 0.6339 | hf_seq2seq | hf_seq2seq_flan_multi | 王緯宸 |  | Week 2 FLAN-T5 pooled train and dev tracks 1-4; saved model; seed42 | `20261212-213330_hf_seq2seq_flan_multi_1129` |

@@ -1,0 +1,221 @@
+{
+  "run_id": "20261225-085929_translate_en_3001",
+  "member": "戴治心",
+  "config": "translate_en",
+  "model": "hf_translate_en",
+  "description": "翻成英文（NLLB-200 distilled 1.3B）+ DeBERTa-v3-base NLI 預訓練（MNLI/FEVER/ANLI）",
+  "note": "G5 dai/final ddbffe7 Colab T4 checkpoint recovery, seed 44",
+  "git_commit": "nogit",
+  "train_seconds": 457.7,
+  "config_full": {
+    "member": "戴治心",
+    "description": "翻成英文（NLLB-200 distilled 1.3B）+ DeBERTa-v3-base NLI 預訓練（MNLI/FEVER/ANLI）",
+    "seed": 44,
+    "train_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_tracks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "model": {
+      "name": "hf_translate_en",
+      "params": {
+        "pretrained": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+        "translator": "facebook/nllb-200-distilled-1.3B",
+        "translate_batch_size": 64,
+        "num_beams": 4,
+        "max_len": 64,
+        "lr": 2e-05,
+        "epochs": 3,
+        "batch_size": 32,
+        "warmup_ratio": 0.1,
+        "fp16": true,
+        "translation_cache": "/content/dai_recovery/translation_cache_nllb1.3B.json"
+      }
+    },
+    "inference": {
+      "symmetric": false
+    },
+    "save_model": true
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.8154,
+      "soft_cons": 0.8917,
+      "hard_cons": 0.8448,
+      "macro_f1": 0.7902,
+      "accuracy": 0.8182,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            137,
+            14,
+            9,
+            14
+          ],
+          [
+            4,
+            170,
+            3,
+            13
+          ],
+          [
+            3,
+            3,
+            174,
+            10
+          ],
+          [
+            12,
+            17,
+            18,
+            59
+          ]
+        ]
+      }
+    },
+    "track2": {
+      "weighted_f1": 0.7794,
+      "soft_cons": 0.8448,
+      "hard_cons": 0.787,
+      "macro_f1": 0.756,
+      "accuracy": 0.7803,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            123,
+            20,
+            13,
+            18
+          ],
+          [
+            6,
+            164,
+            5,
+            15
+          ],
+          [
+            5,
+            3,
+            167,
+            15
+          ],
+          [
+            8,
+            16,
+            21,
+            61
+          ]
+        ]
+      }
+    },
+    "track3": {
+      "weighted_f1": 0.7441,
+      "soft_cons": 0.852,
+      "hard_cons": 0.7545,
+      "macro_f1": 0.7216,
+      "accuracy": 0.747,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            117,
+            24,
+            18,
+            15
+          ],
+          [
+            12,
+            158,
+            5,
+            15
+          ],
+          [
+            11,
+            3,
+            162,
+            14
+          ],
+          [
+            8,
+            19,
+            23,
+            56
+          ]
+        ]
+      }
+    },
+    "track4": {
+      "weighted_f1": 0.7721,
+      "soft_cons": 0.8616,
+      "hard_cons": 0.7864,
+      "macro_f1": 0.7487,
+      "accuracy": 0.7732,
+      "n_instances": 3960,
+      "n_reversible_pairs": 1662,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            741,
+            122,
+            83,
+            98
+          ],
+          [
+            49,
+            979,
+            22,
+            90
+          ],
+          [
+            45,
+            18,
+            983,
+            94
+          ],
+          [
+            60,
+            97,
+            120,
+            359
+          ]
+        ]
+      }
+    }
+  }
+}

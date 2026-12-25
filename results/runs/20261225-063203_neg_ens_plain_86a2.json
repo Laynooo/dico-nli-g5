@@ -1,0 +1,194 @@
+{
+  "run_id": "20261225-063203_neg_ens_plain_86a2",
+  "member": "林綖宣",
+  "config": "neg_ens_plain",
+  "model": "neg_threshold",
+  "description": "NEG 閾值 b=4.0（plain），從 train holdout 選",
+  "note": "20261225-055849_lang3_plain_853b + 20261225-061758_neg_mdeberta_multi_lang.json",
+  "git_commit": "f4fa7bb",
+  "train_seconds": 0,
+  "config_full": {
+    "runs": [
+      "/content/drive/MyDrive/深度學習/G5-DiCo/weights/20261225-055849_lang3_plain_853b"
+    ],
+    "threshold": 4.0,
+    "threshold_file": "20261225-061758_neg_mdeberta_multi_lang.json",
+    "inference": {
+      "symmetric": false
+    }
+  },
+  "dev": {
+    "track1": {
+      "weighted_f1": 0.8106,
+      "soft_cons": 0.9206,
+      "hard_cons": 0.87,
+      "macro_f1": 0.7815,
+      "accuracy": 0.8167,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            145,
+            7,
+            7,
+            15
+          ],
+          [
+            7,
+            173,
+            3,
+            7
+          ],
+          [
+            9,
+            3,
+            170,
+            8
+          ],
+          [
+            18,
+            14,
+            23,
+            51
+          ]
+        ]
+      }
+    },
+    "track2": {
+      "weighted_f1": 0.7725,
+      "soft_cons": 0.9278,
+      "hard_cons": 0.8484,
+      "macro_f1": 0.7392,
+      "accuracy": 0.7848,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            142,
+            9,
+            12,
+            11
+          ],
+          [
+            12,
+            171,
+            2,
+            5
+          ],
+          [
+            15,
+            4,
+            166,
+            5
+          ],
+          [
+            22,
+            18,
+            27,
+            39
+          ]
+        ]
+      }
+    },
+    "track3": {
+      "weighted_f1": 0.7541,
+      "soft_cons": 0.9242,
+      "hard_cons": 0.8339,
+      "macro_f1": 0.7183,
+      "accuracy": 0.7652,
+      "n_instances": 660,
+      "n_reversible_pairs": 277,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            143,
+            11,
+            9,
+            11
+          ],
+          [
+            14,
+            165,
+            3,
+            8
+          ],
+          [
+            15,
+            3,
+            160,
+            12
+          ],
+          [
+            20,
+            24,
+            25,
+            37
+          ]
+        ]
+      }
+    },
+    "track4": {
+      "weighted_f1": 0.7507,
+      "soft_cons": 0.9266,
+      "hard_cons": 0.8303,
+      "macro_f1": 0.7155,
+      "accuracy": 0.7649,
+      "n_instances": 3960,
+      "n_reversible_pairs": 1662,
+      "confusion_matrix": {
+        "labels": [
+          "EQUIVALENCE",
+          "FORWARD_ENTAILMENT",
+          "BACKWARD_ENTAILMENT",
+          "NEGATIVE_OTHER"
+        ],
+        "matrix": [
+          [
+            865,
+            66,
+            62,
+            51
+          ],
+          [
+            98,
+            980,
+            19,
+            43
+          ],
+          [
+            101,
+            26,
+            976,
+            37
+          ],
+          [
+            119,
+            138,
+            171,
+            208
+          ]
+        ]
+      }
+    }
+  }
+}
